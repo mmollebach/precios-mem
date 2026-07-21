@@ -82,7 +82,7 @@
   /* sparkline serie */
   .serie{background:var(--card);border-radius:14px;padding:14px 22px 8px;margin-bottom:16px}
   .serie h3{font-size:13px;font-weight:400;letter-spacing:2px;color:var(--ink-2);text-transform:uppercase;margin-bottom:2px}
-  .serie svg{display:block;width:100%;height:86px}
+  .serie svg{display:block;width:100%;height:116px}
   .serie .lbl{font-size:11px;fill:var(--ink-3)}
 
   .block{background:var(--card);border-radius:14px;padding:10px 14px;margin-bottom:14px;border-left:6px solid var(--verde)}
@@ -144,7 +144,7 @@
 
   <div class="serie">
     <h3>Monómico USD/MWh — ene-20 a jun-26 <span style="letter-spacing:0;text-transform:none;color:var(--ink-3)">(clic para elegir mes)</span></h3>
-    <svg id="spark" viewBox="0 0 956 86" preserveAspectRatio="none"></svg>
+    <svg id="spark" viewBox="0 0 956 116" preserveAspectRatio="none"></svg>
   </div>
 
   <div class="block b-ene"><table id="tEne"></table></div>
@@ -313,19 +313,36 @@ function render(k){
 /* sparkline de la serie */
 function drawSpark(){
   const svg=document.getElementById('spark');
-  const W=956,H=86,padL=8,padR=8,padT=12,padB=14;
+  const W=956,H=116,padL=8,padR=8,padT=26,padB=14;
   const vals=KEYS.map(k=>DATA[k].tot.mono/DATA[k].tc);
   const mn=Math.min(...vals), mx=Math.max(...vals);
   const x=i=>padL+(W-padL-padR)*i/(KEYS.length-1);
   const y=v=>padT+(H-padT-padB)*(1-(v-mn)/(mx-mn));
   const pts=vals.map((v,i)=>`${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(' ');
   const ci=KEYS.indexOf(CUR);
-  svg.innerHTML=`
+  const iU1=KEYS.indexOf('2202'), iU2=KEYS.indexOf('2212');
+  const iG=KEYS.indexOf('2307');
+  const iI1=KEYS.indexOf('2603'), iI2=KEYS.length-1;
+  let hitos='';
+  if(iU1>=0&&iU2>=0) hitos+=`<rect class="hito" data-h="ucrania" x="${x(iU1)}" y="4" width="${x(iU2)-x(iU1)}" height="${H-4-padB}" fill="#E74433" opacity="0.09"/>
+    <text x="${(x(iU1)+x(iU2))/2}" y="15" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#E74433" pointer-events="none">GUERRA UCRANIA</text>`;
+  if(iI1>=0) hitos+=`<rect class="hito" data-h="iran" x="${x(iI1)}" y="4" width="${x(iI2)-x(iI1)}" height="${H-4-padB}" fill="#E74433" opacity="0.09"/>
+    <text x="${x(iI1)-6}" y="15" text-anchor="end" font-size="10.5" font-weight="bold" fill="#E74433" pointer-events="none">GUERRA IR&Aacute;N &#9656;</text>`;
+  if(iG>=0) hitos+=`<line x1="${x(iG)}" y1="4" x2="${x(iG)}" y2="${H-padB}" stroke="#3A7060" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <rect class="hito" data-h="gpm" x="${x(iG)-8}" y="4" width="16" height="${H-4-padB}" fill="transparent"/>
+    <text x="${x(iG)+7}" y="15" font-size="10.5" font-weight="bold" fill="#3A7060" pointer-events="none">&#9656; GASODUCTO VACA MUERTA</text>`;
+  svg.setAttribute('viewBox','0 0 956 116');
+  svg.innerHTML= hitos + `
     <polyline points="${pts}" fill="none" stroke="#2C584E" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
     <text class="lbl" x="${Math.min(x(vals.indexOf(mx)),W-14)}" y="${y(mx)-4}" text-anchor="${x(vals.indexOf(mx))>W-45?'end':'middle'}">${fmtUSD(mx)}</text>
     <text class="lbl" x="${Math.min(x(vals.indexOf(mn)),W-14)}" y="${y(mn)+12}" text-anchor="${x(vals.indexOf(mn))>W-45?'end':'middle'}">${fmtUSD(mn)}</text>
     <circle cx="${x(ci)}" cy="${y(vals[ci])}" r="5.5" fill="#E74433" stroke="#fff" stroke-width="2"/>` +
-    KEYS.map((k,i)=>`<circle data-k="${k}" cx="${x(i)}" cy="${y(vals[i])}" r="9" fill="transparent" style="cursor:pointer"/>`).join('');
+    KEYS.map((k,i)=>`<circle data-k="${k}" cx="${x(i)}" cy="${y(vals[i])}" r="8" fill="transparent" style="cursor:pointer"/>`).join('');
+  const HITO_TXT={
+    ucrania:'<b>Guerra de Ucrania</b> (feb-22 a fines de 2022)<br>Shock mundial del GNL: Argentina import&oacute; 56 barcos a precios de crisis. El mon&oacute;mico salt&oacute; de 74 a un pico de <b>127,9 USD/MWh</b> (jul-22).',
+    gpm:'<b>Entrada del Gasoducto Perito Moreno</b> (jul-23)<br>El gas de Vaca Muerta llega en firme al sistema (+ reversi&oacute;n del Norte en 2024). Los inviernos se abarataron: jun-23 104,5 &rarr; jun-25 95,6 USD/MWh, con cada vez menos GNL importado.',
+    iran:'<b>Guerra en Ir&aacute;n</b> (2026)<br>Crudo y GNL importado m&aacute;s caros justo en el pico invernal: r&eacute;cord de <b>182,9 USD/MWh</b> en jun-26, un 43% arriba del pico de Ucrania, pese al aporte de Vaca Muerta (~20 barcos vs 56 en 2022).'};
+  svg.querySelectorAll('rect.hito').forEach(r=>{ bindTip(r, ()=>HITO_TXT[r.dataset.h]); });
   svg.querySelectorAll('circle[data-k]').forEach(c=>{
     const k=c.dataset.k;
     bindTip(c, ()=>`<b>${nomCorto(k)}</b><br>${fmtUSD(DATA[k].tot.mono/DATA[k].tc)} USD/MWh<br>${fmtP(DATA[k].tot.mono)} $/MWh`);
