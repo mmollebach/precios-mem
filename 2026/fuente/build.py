@@ -14,7 +14,7 @@ logo = base64.b64encode(open(os.path.join(R, 'src', 'logo_MEB.png'), 'rb').read(
 h = rd('pagina.html')
 h = h.replace('/*__CSS__*/', rd('estilos.css')).replace('__LOGO__', logo)
 h = h.replace('/*__DATA__*/', json.dumps(D, ensure_ascii=False, separators=(',', ':')))
-h = h.replace('/*__APP__*/', rd('app.js')).replace('__GENERADO__', D['generado']).replace('__ULTIMO__', D['ultimo'])
+h = h.replace('/*__HITOS__*/', rd('hitos.js')).replace('/*__APP__*/', rd('app.js')).replace('__GENERADO__', D['generado']).replace('__ULTIMO__', D['ultimo'])
 assert '__' not in h.replace('__listo', ''), 'quedó un marcador sin reemplazar'
 open(os.path.join(RAIZ, 'index.html'), 'w', encoding='utf-8').write(h)
 print('index.html', len(h.encode()), 'bytes · controles de datos OK')

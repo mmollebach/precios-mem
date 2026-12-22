@@ -11,6 +11,7 @@ Página interactiva con el año del Mercado Eléctrico Mayorista (MEM) en datos:
 | `index.html` | La página (autocontenida: datos, estilos y código adentro) |
 | `lib/echarts.min.js` | Biblioteca de gráficos ECharts 5.5.1 (si falta, la página la busca en jsDelivr) |
 | `og.png` | Imagen de vista previa del enlace (1200 × 627) |
+| `Resumen_MEM_2026_librito.pdf` | El mismo resumen en formato librito A4 (22 páginas: una por sección y una por cada mes), para leer o imprimir |
 | `datos/datos2026.json` | Series mensuales y agregados que usa la página |
 | `datos/base_cammesa.json` | Base oficial de CAMMESA (Variables Relevantes, ene-2022 a oct-2026) extraída del Monitor MEM, para verificar |
 | `fuente/` | Scripts y plantillas para regenerar todo (`datos.py`, `build.py`, `build_carrusel.py`, `carrusel.js`, `src/`) |
@@ -26,10 +27,11 @@ Página interactiva con el año del Mercado Eléctrico Mayorista (MEM) en datos:
 ## Cómo actualizar (por ejemplo, en enero con diciembre)
 
 1. Editar `fuente/datos.py`: agregar el mes a cada serie (y `"dic"` a `M26`). Las series salen de la base «Variables Relevantes del MEM» de CAMMESA.
-2. Si hay hitos nuevos, sumarlos a la lista `HITOS` de `fuente/src/app.js` (fecha, tipo, título, texto y fuente).
+2. Si hay hitos nuevos, sumarlos a la lista `HITOS` de `fuente/src/hitos.js` (fecha, tipo, título, texto y fuente).
 3. `python3 fuente/extraer_datos.py <monitor_mem.sqlite> <precios_serie.csv> datos/base_cammesa.json` con la base nueva y `python3 fuente/verificar_contra_base.py`: compara lo cargado en `datos.py` con la base oficial.
 4. `python3 fuente/build.py` → regenera `index.html` y `datos/datos2026.json`. El script corta si falla algún control (asignada + MAT + spot = oferta; suma por fuente = oferta; promedios de 12 meses de CAMMESA).
 5. `python3 fuente/build_carrusel.py && node fuente/carrusel.js` → regenera el carrusel y `og.png` (necesita Node, Playwright y Chrome).
+6. `python3 fuente/build_librito.py && node fuente/librito.js` → regenera `Resumen_MEM_2026_librito.pdf`. Los hitos salen de `fuente/src/hitos.js` y los bloques «Lo que viene» y «Fuentes» de `fuente/src/pagina.html`, así que el librito y la página no se desfasan.
 
 ## Salvedades
 

@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<title>Mercado eléctrico argentino · Resumen 2026 — MEB Ingeniería</title>
+<meta name="author" content="Ing. Marcelo Molle — MEB Ingeniería · Proyectos Eléctricos">
+<style>
+@page{size:A4; margin:0}
+*{box-sizing:border-box}
+html,body{margin:0; padding:0; background:#fff; font:17px/1.45 Arial, Helvetica, sans-serif; color:#1F2B28; -webkit-print-color-adjust:exact; print-color-adjust:exact}
+a{color:#3A7060}
+.pg{width:1240px; height:1754px; position:relative; overflow:hidden; background:#F4F6F5; page-break-after:always; break-after:page; display:flex; flex-direction:column}
+.pg:last-child{page-break-after:auto; break-after:auto}
+.cab{height:86px; flex:none; background:#2C584E; color:#fff; display:flex; align-items:center; gap:20px; padding:0 56px}
+.cab .m{display:flex; flex-direction:column; align-items:center}
+.cab img{height:50px; display:block}
+.cab .m span{font-size:9px; letter-spacing:.17em; margin-top:1px}
+.cab .t{font-size:19px; font-weight:700}
+.cab .e{margin-left:auto; font-size:14px; letter-spacing:.12em; text-transform:uppercase; opacity:.9}
+.cu{flex:1; min-height:0; padding:34px 56px 0; display:flex; flex-direction:column}
+.pie{flex:none; height:46px; margin:0 56px; border-top:1px solid #DDE4E1; display:flex; align-items:center; justify-content:space-between; font-size:12.5px; color:#8A9792}
+.sec{display:flex; align-items:baseline; gap:14px; margin-bottom:6px}
+.sec .n{font-size:17px; font-weight:700; color:#E74433; letter-spacing:.08em}
+h2{margin:0; font-size:36px; line-height:1.15; color:#2C584E}
+.in{margin:4px 0 18px; font-size:18.5px; color:#5C6B66; line-height:1.45}
+.tj{background:#fff; border:1px solid #DDE4E1; border-radius:12px; padding:16px 20px 12px; min-width:0}
+.tj h3{margin:0; font-size:19px; color:#2C584E; line-height:1.3}
+.tj .sub{margin:2px 0 6px; font-size:14.5px; color:#5C6B66}
+.tj .fu{margin:6px 0 0; font-size:12.5px; color:#8A9792; line-height:1.4}
+.g{width:100%}
+.fila{display:grid; gap:16px; margin-top:16px}
+.f2{grid-template-columns:1fr 1fr} .f3{grid-template-columns:repeat(3,1fr)} .f4{grid-template-columns:repeat(4,1fr)} .f75{grid-template-columns:7fr 5fr}
+.ind{background:#fff; border:1px solid #DDE4E1; border-top:4px solid #3A7060; border-radius:12px; padding:13px 16px 12px}
+.ind .r{font-size:12px; letter-spacing:.07em; text-transform:uppercase; color:#5C6B66}
+.ind .v{font-size:32px; font-weight:700; line-height:1.15; margin-top:3px; font-variant-numeric:tabular-nums}
+.ind .v small{font-size:14px; font-weight:400; color:#5C6B66; margin-left:4px}
+.ind .c{font-size:13.5px; color:#5C6B66; margin-top:3px; line-height:1.35}
+.nota{background:#EEF3F1; border-left:5px solid #3A7060; border-radius:0 10px 10px 0; padding:12px 16px; font-size:15.5px; line-height:1.42}
+.nota .gr{display:block; font-size:24px; font-weight:700; color:#2C584E; line-height:1.2; margin-bottom:3px; font-variant-numeric:tabular-nums}
+.ley{display:flex; flex-wrap:wrap; gap:4px 20px; font-size:14.5px; color:#5C6B66; margin:4px 0 2px}
+.ley span{display:inline-flex; align-items:center; gap:7px; white-space:nowrap}
+.ley i{width:16px; height:9px; border-radius:2px; display:inline-block}
+.ley i.tr{background:none !important; border-top:2.5px dashed #B4BFBB; height:0; border-radius:0}
+.ley b{color:#1F2B28; font-variant-numeric:tabular-nums}
+table.t{border-collapse:collapse; width:100%; font-size:14.5px; font-variant-numeric:tabular-nums}
+table.t th{background:#3A7060; color:#fff; font-weight:700; text-align:right; padding:7px 10px; white-space:nowrap}
+table.t th:first-child, table.t td:first-child{text-align:left}
+table.t td{padding:5.5px 10px; text-align:right; border-bottom:1px solid #E6ECEA; white-space:nowrap}
+table.t tr.tot td{background:#FBE4DE; font-weight:700}
+.tm table.t{font-size:14px} .tm table.t td{padding:3.6px 10px} .tm table.t th{padding:6px 10px}
+table.t td.sb{padding-left:26px; color:#5C6B66}
+.seg{display:flex; height:30px; gap:2px; border-radius:6px; overflow:hidden; margin-top:6px}
+.seg div{height:100%}
+/* portada */
+.pg.por{background:#2C584E; color:#fff}
+.por .cu{padding:86px 90px 0}
+.por img.lg{height:80px; align-self:flex-start}
+.por .fm{font-size:13px; letter-spacing:.2em; margin:6px 0 0 3px}
+.por .k{color:#FF8A7B; font-size:21px; letter-spacing:.15em; font-weight:700; margin-top:120px; text-transform:uppercase}
+.por h1{font-size:88px; line-height:1.04; margin:16px 0 0}
+.por h1 em{font-style:normal; color:#FF8A7B}
+.por .b{color:#DCE6E2; font-size:25px; line-height:1.4; margin:26px 0 0; max-width:960px}
+.por .ix{margin-top:44px; display:grid; grid-template-columns:1fr 1fr; gap:0 60px; font-size:19px}
+.por .ix div{display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px solid rgba(255,255,255,.22)}
+.por .ix b{color:#FF8A7B; margin-right:10px; font-variant-numeric:tabular-nums}
+.por .ix span:last-child{color:#DCE6E2; font-variant-numeric:tabular-nums}
+.por .pp{margin:auto 90px 60px; display:flex; justify-content:space-between; align-items:flex-end; font-size:16px; color:#DCE6E2; line-height:1.5}
+/* hitos del resumen */
+.hl{display:grid; grid-template-columns:1fr 1fr; gap:10px 28px; margin-top:14px; font-size:16.5px}
+.hl div{display:flex; gap:10px; align-items:baseline}
+.hl .nr{flex:none; width:24px; height:24px; border-radius:50%; background:#2C584E; color:#fff; font-size:12.5px; font-weight:700; display:inline-flex; align-items:center; justify-content:center; transform:translateY(3px)}
+.hl .ff{color:#E74433; font-weight:700; font-size:12.5px; letter-spacing:.04em; white-space:nowrap}
+/* mes */
+.mesnav{display:flex; gap:6px; margin:2px 0 14px}
+.mesnav span{flex:1; text-align:center; font-size:13px; padding:5px 0; border-radius:7px; border:1px solid #DDE4E1; background:#fff; color:#8A9792; text-transform:capitalize}
+.mesnav span.on{background:#2C584E; border-color:#2C584E; color:#fff; font-weight:700}
+.mt{font-size:42px; font-weight:700; color:#1F2B28; line-height:1.1; margin:0 0 8px}
+.lect{font-size:17px; color:#1F2B28; line-height:1.45; margin:0 0 14px; background:#EEF3F1; border-left:5px solid #3A7060; border-radius:0 10px 10px 0; padding:13px 18px}
+.bar{display:grid; grid-template-columns:170px 1fr 90px 64px; gap:10px; align-items:center; font-size:14.5px; padding:4px 0}
+.bar .b{height:18px; background:#EEF3F1; border-radius:4px; overflow:hidden}
+.bar .b i{display:block; height:100%; border-radius:4px}
+.bar .n{text-align:right; font-variant-numeric:tabular-nums; color:#5C6B66}
+.bar .p{text-align:right; font-weight:700; font-variant-numeric:tabular-nums}
+.que{margin:6px 0 0; padding:0; list-style:none}
+.que li{padding:8px 0; border-bottom:1px solid #E6ECEA; font-size:14.5px; line-height:1.4; color:#5C6B66}
+.que li:last-child{border-bottom:0}
+.que .ff{font-size:11.5px; color:#E74433; font-weight:700; letter-spacing:.05em; text-transform:uppercase}
+.que b{display:block; color:#1F2B28; font-size:15.5px; margin:1px 0 2px}
+/* línea de tiempo */
+.lt{position:relative; margin:0; padding:0 0 0 26px; list-style:none}
+.lt::before{content:""; position:absolute; left:7px; top:8px; bottom:8px; width:2px; background:#DCE6E2}
+.lt li{position:relative; padding:0 0 30px}
+.lt li::before{content:""; position:absolute; left:-25px; top:6px; width:12px; height:12px; border-radius:50%; background:#fff; border:2.5px solid #3A7060}
+.lt li.com::before{border-color:#f47230} .lt li.mer::before{border-color:#257de0}
+.lt .ff{font-size:14.5px; font-weight:700; letter-spacing:.05em; color:#5C6B66; text-transform:uppercase}
+.lt .ins{display:inline-block; font-size:12.5px; border-radius:999px; padding:1px 9px; margin-left:8px; background:#DCE6E2; color:#2C584E; font-weight:700; letter-spacing:.03em; text-transform:none}
+.lt h4{margin:3px 0 4px; font-size:23px; color:#1F2B28}
+.lt p{margin:0; font-size:18.5px; color:#5C6B66; line-height:1.45}
+.lt .fu{font-size:14px; color:#8A9792; margin-top:5px}
+/* 2027 y fuentes (bloques tomados de la página) */
+.prox{display:grid; grid-template-columns:1fr 1fr; gap:24px}
+.prox .tarjeta{background:#fff; border:1px solid #DDE4E1; border-top:4px solid #3A7060; border-radius:12px; padding:30px 30px 26px}
+.prox .cu2,.prox .tarjeta > .cu{all:unset; display:block; font-size:15px; letter-spacing:.06em; text-transform:uppercase; color:#E74433; font-weight:700}
+.prox h3{margin:8px 0 0; font-size:30px; color:#2C584E; line-height:1.25}
+.prox p{margin:16px 0 0; font-size:22px; color:#5C6B66; line-height:1.5}
+.prox p.pie{all:unset; display:block; margin-top:18px; font-size:14.5px; color:#8A9792}
+.fuentes .grilla{display:grid; grid-template-columns:1fr; gap:18px}
+.fuentes .tarjeta{background:#fff; border:1px solid #DDE4E1; border-radius:12px; padding:28px 32px 22px}
+.fuentes h3{margin:0 0 8px; font-size:25px; color:#2C584E}
+.fuentes ul{margin:8px 0 0; padding-left:24px; font-size:21px; color:#5C6B66; line-height:1.5}
+.fuentes li{margin-bottom:18px}
+.colofon{margin-top:24px; background:#2C584E; color:#fff; border-radius:12px; padding:30px 32px; font-size:19.5px; line-height:1.5}
+.colofon b{color:#FF8A7B}
+.colofon a{color:#fff}
+</style>
+</head>
+<body>
+<div id="libro"></div>
+<template id="t-y2027">__Y2027__</template>
+<template id="t-fuentes">__FUENTES__</template>
+<script>window.DATOS = /*__DATA__*/; window.LOGO = 'data:image/png;base64,__LOGO__';</script>
+<script src="../../lib/echarts.min.js"></script>
+<script>
+/*__HITOS__*/
+</script>
+<script>
+(function () {
+  'use strict';
+  var D = window.DATOS, S = D.s, Y = D.y25, A = D.agg, MES = D.meses, N = MES.length;
+  var MESL = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+  var MES13 = ['nov-25', 'dic-25'].concat(MES.map(function (m) { return m + '-26'; }));
+  var C = { spot: '#f47230', asig: '#257de0', mat: '#00b894', cmo: '#6a4ce2', ctx: '#B4BFBB', brent: '#5C6B66', ter: '#f47230', nuc: '#6a4ce2', hid: '#257de0', ley: '#008a17', imp: '#ee7fac', gasnac: '#257de0', gasimp: '#00b894', go: '#f47230', pos: '#257de0', neg: '#f47230' };
+  var T1 = '#1F2B28', T2 = '#5C6B66', T3 = '#8A9792', GR = '#E6ECEA', F = 'Arial, Helvetica, sans-serif';
+  function nf(v, d) { if (v == null || isNaN(v)) return 's/d'; d = d == null ? 1 : d; return Number(v).toLocaleString('es-AR', { minimumFractionDigits: d, maximumFractionDigits: d }); }
+  function sg(v, d) { if (v == null || isNaN(v)) return '—'; return (v > 0 ? '+' : v < 0 ? '−' : '') + nf(Math.abs(v), d == null ? 1 : d); }
+  function sum(a) { return a.reduce(function (x, y) { return x + (y || 0); }, 0); }
+  function May(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
+  var H = window.crearHitos(D, nf), HITOS = H.HITOS, KN = H.KN, fuHtml = H.fuHtml;
+  var libro = document.getElementById('libro'), pend = [];
+
+  /* ---------------- armado de páginas ---------------- */
+  function pg(etq, cuerpo, cls) {
+    var d = document.createElement('div'); d.className = 'pg ' + (cls || '');
+    d.innerHTML = '<div class="cab"><div class="m"><img src="' + window.LOGO + '" alt=""><span>ING. MARCELO MOLLE</span></div><div class="t">Mercado eléctrico argentino · Resumen 2026</div><div class="e">' + etq + '</div></div>' +
+      '<div class="cu">' + cuerpo + '</div><div class="pie"><span>MEB Ingeniería · Proyectos Eléctricos — Ing. Marcelo Molle · Datos públicos de CAMMESA, enero a noviembre de 2026</span><span class="np"></span></div>';
+    libro.appendChild(d); return d;
+  }
+  function sec(n, t, intro) { return '<div class="sec"><span class="n">' + n + '</span><h2>' + t + '</h2></div>' + (intro ? '<p class="in">' + intro + '</p>' : ''); }
+  function tj(tit, sub, cont, fu, st) { return '<div class="tj"' + (st ? ' style="' + st + '"' : '') + '>' + (tit ? '<h3>' + tit + '</h3>' : '') + (sub ? '<p class="sub">' + sub + '</p>' : '') + cont + (fu ? '<p class="fu">' + fu + '</p>' : '') + '</div>'; }
+  function gr(id, h) { return '<div class="g" id="' + id + '" style="height:' + h + 'px"></div>'; }
+  function inds(a, cols) { return '<div class="fila f' + cols + '" style="margin-top:0">' + a.map(function (x) { return '<div class="ind"><div class="r">' + x[0] + '</div><div class="v">' + x[1] + '<small>' + x[2] + '</small></div><div class="c">' + x[3] + '</div></div>'; }).join('') + '</div>'; }
+  function notas(a) { return '<div class="fila f3">' + a.map(function (x) { return '<div class="nota"><span class="gr">' + x[0] + '</span>' + x[1] + '</div>'; }).join('') + '</div>'; }
+  function tabla(cab, filas, tot) { return '<table class="t"><thead><tr>' + cab.map(function (c) { return '<th>' + c + '</th>'; }).join('') + '</tr></thead><tbody>' + filas.map(function (f, i) { return '<tr' + (tot && i === filas.length - 1 ? ' class="tot"' : '') + '>' + f.map(function (c) { return '<td>' + c + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table>'; }
+  function ley(a) { return '<div class="ley">' + a.map(function (x) { return '<span><i' + (x[2] ? ' class="tr"' : ' style="background:' + x[1] + '"') + '></i>' + x[0] + '</span>'; }).join('') + '</div>'; }
+  var FVR = 'Fuente: CAMMESA, Variables Relevantes del MEM';
+
+  /* ---------------- gráficos ---------------- */
+  function ch(id, o) { pend.push(function () { o.animation = false; o.textStyle = { fontFamily: F }; echarts.init(document.getElementById(id), null, { renderer: 'svg' }).setOption(o); }); }
+  function ax(d, x) { var o = { type: 'category', data: d, axisLine: { lineStyle: { color: '#C9D3CF' } }, axisTick: { show: false }, axisLabel: { color: T2, fontSize: 14, interval: 0 } }; for (var k in x) o[k] = x[k]; return o; }
+  function ay(x) { var o = { type: 'value', splitLine: { lineStyle: { color: GR } }, axisLabel: { color: T2, fontSize: 14, formatter: function (v) { return v.toLocaleString('es-AR'); } } }; for (var k in x) o[k] = x[k]; return o; }
+  function un(t, top) { return [{ type: 'text', left: 4, top: top || 2, silent: true, style: { text: t, fill: T3, fontSize: 13, fontFamily: F } }]; }
+  function lin(d, c, x) { var o = { type: 'line', data: d, symbol: 'circle', symbolSize: 9, lineStyle: { width: 2.6, color: c }, itemStyle: { color: c, borderColor: '#fff', borderWidth: 2 } }; for (var k in x) o[k] = x[k]; return o; }
+  function bar(d, c, x) { var o = { type: 'bar', data: d, barMaxWidth: 34, itemStyle: { color: c, borderRadius: [4, 4, 0, 0] } }; for (var k in x) o[k] = x[k]; return o; }
+  function et(co, t, pos, c) { return { coord: co, value: t, symbol: 'circle', symbolSize: 1, label: { show: true, formatter: t, position: pos || 'top', distance: 10, fontSize: 15, fontWeight: 700, color: c || T1 } }; }
+  var GRD = { left: 4, right: 22, top: 30, bottom: 4, containLabel: true };
+
+  /* ---------------- portada ---------------- */
+  var por = document.createElement('div'); por.className = 'pg por';
+  por.innerHTML = '<div class="cu"><img class="lg" src="' + window.LOGO + '" alt="MEB Ingeniería"><div class="fm">ING. MARCELO MOLLE</div>' +
+    '<div class="k">Mercado eléctrico argentino · Resumen 2026</div>' +
+    '<h1>De <em>' + nf(S.spot[0], 0) + '</em> a <em>' + nf(S.spot[5], 0) + '</em> y de vuelta a <em>' + nf(S.spot[10], 0) + '</em> USD/MWh</h1>' +
+    '<p class="b">El año del Mercado Eléctrico Mayorista en datos: precios, petróleo y gas, generación, demanda, los tres mercados de la Res. SE 400/2025, un resumen de cada mes, la regulación del año y lo que ya tiene fecha para 2027.</p>' +
+    '<div class="g" id="g-por" style="height:330px; margin-top:30px"></div><div class="ix" id="ix"></div></div>' +
+    '<div class="pp"><span>Elaboración propia con datos públicos de CAMMESA<br>Enero a noviembre de 2026 · edición del ' + D.generado + '</span><span style="text-align:right">Versión interactiva<br><b style="color:#fff">mmollebach.github.io/precios-mem/2026</b></span></div>';
+  libro.appendChild(por);
+  ch('g-por', { grid: { left: 20, right: 30, top: 50, bottom: 30 },
+    xAxis: { type: 'category', data: MES, axisLine: { lineStyle: { color: 'rgba(255,255,255,.35)' } }, axisTick: { show: false }, axisLabel: { color: '#DCE6E2', fontSize: 16, interval: 0 } }, yAxis: { type: 'value', show: false, max: 215 },
+    series: [{ type: 'line', data: S.spot, symbol: 'circle', symbolSize: 12, lineStyle: { width: 4.5, color: '#FF8A7B' }, itemStyle: { color: '#FF8A7B', borderColor: '#2C584E', borderWidth: 3 }, areaStyle: { color: '#FF8A7B', opacity: 0.16 },
+      markPoint: { data: [0, 5, 10].map(function (i) { var m = et([i, S.spot[i]], nf(S.spot[i]), 'top', '#fff'); m.label.fontSize = 20; return m; }) } }] });
+  var IX = [];
+  function marca(n, t, el) { IX.push([n, t, el]); }
+
+  /* ---------------- resumen ---------------- */
+  var HG = HITOS.filter(function (h) { return h.g; });
+  var p = pg('Resumen', sec('', 'El año en una página', '2026 fue el primer año completo con las reglas de la Res. SE 400/2025. En el medio hubo una guerra que llevó el petróleo por encima de 120 USD/bbl, un invierno que se cubrió con gas importado y gasoil, y una primavera con tanta agua que el precio volvió al punto de partida aunque el crudo seguía caro.') +
+    inds([
+      ['Monómico spot · promedio', nf(A.spot_prom), 'USD/MWh', 'ene–nov · ' + sg(A.spot_var) + ' % vs. 2025 (' + nf(A.spot_prom_25) + ')'],
+      ['Pico mensual', nf(A.spot_max), 'USD/MWh', 'junio · ' + nf(A.spot_max / S.spot[0]) + ' veces el valor de enero'],
+      ['Cierre', nf(S.spot[10]), 'USD/MWh', 'noviembre · ' + sg(A.spot_caida) + ' % desde junio'],
+      ['Demanda', nf(A.dem, 0), 'GWh', 'ene–nov · ' + sg(A.dem_var) + ' % vs. 2025'],
+      ['Gasto en combustibles', nf(A.gasto, 0), 'MM USD', sg(A.gasto_var, 0) + ' % vs. 2025 · ' + nf(A.gasto_inv_pct, 0) + ' % entre mayo y agosto'],
+      ['Contratos (MAT)', nf(S.m_mat[10], 0), 'GWh', 'noviembre · ' + sg(A.mat_var, 0) + ' % interanual · ' + nf(A.mat_share_nov) + ' % de la oferta']
+    ], 3) +
+    '<div style="height:16px"></div>' +
+    tj('El spot casi se triplicó en invierno y cerró por debajo de enero', 'Monómico spot del MEM, promedio mensual, USD/MWh. Los números marcan los hitos del año.',
+      ley([['2026', C.spot], ['2025', '', 1]]) + gr('g-res', 740) +
+      '<div class="hl">' + HG.map(function (h, i) { return '<div><span class="nr">' + (i + 1) + '</span><span><span class="ff">' + h.f + '</span> · ' + h.t + '</span></div>'; }).join('') + '</div>',
+      FVR + ' (base a octubre y resumen de noviembre de 2026). Antes de noviembre de 2025 no existían los tres mercados; la comparación con 2025 es orientativa.'));
+  marca('', 'El año en una página', p);
+  ch('g-res', { grid: { left: 4, right: 26, top: 40, bottom: 4, containLabel: true }, graphic: un('USD/MWh'), xAxis: ax(MES), yAxis: ay({ max: 240, interval: 40 }),
+    series: [lin(S.spot, C.spot, { z: 3, symbolSize: 10, lineStyle: { width: 3, color: C.spot }, areaStyle: { color: C.spot, opacity: 0.1 },
+      markPoint: { data: HG.map(function (h, i) { return { coord: [h.m, S.spot[h.m]], value: i + 1, symbol: 'circle', symbolSize: 26, symbolOffset: [0, -25], itemStyle: { color: '#2C584E', borderColor: '#fff', borderWidth: 2 }, label: { show: true, formatter: String(i + 1), color: '#fff', fontWeight: 700, fontSize: 13 } }; }) } }),
+      lin(Y.spot.slice(0, 11), C.ctx, { symbol: 'none', lineStyle: { width: 2.4, type: [7, 5], color: C.ctx } })] });
+
+  /* ---------------- 01 precios ---------------- */
+  var sp = [Y.spot[10], Y.spot[11]].concat(S.spot), as = Y.asig_nov_dic.concat(S.asig), ma = Y.mat_nov_dic.concat(S.mat);
+  p = pg('01 · Precios', sec('01', 'Un mismo mes, tres precios', 'Con la Res. SE 400/2025 la energía se liquida en tres mercados. La demanda de las distribuidoras (primero la residencial, después la no residencial) se cubre con la generación asignada; quien firma un contrato paga el precio pactado en el Mercado a Término (MAT); el resto, incluidos los grandes usuarios de las distribuidoras (GUDI), queda expuesto al spot.') +
+    tj('En invierno el spot llegó a más del doble que el contrato', 'Precio monómico por mercado, USD/MWh, noviembre de 2025 a noviembre de 2026.', ley([['Spot', C.spot], ['Asignada', C.asig], ['Contratos (MAT)', C.mat]]) + gr('g-tres', 560)) +
+    notas([
+      [A.meses_spot_menor_mat + ' de 11 meses', 'el spot fue más barato que el contrato (MAT). Aun así, el promedio del año favoreció al contrato.'],
+      [sg(A.spot_prom - A.mat_prom) + ' USD/MWh', 'es la diferencia entre el promedio del spot (' + nf(A.spot_prom) + ') y el del MAT (' + nf(A.mat_prom) + '). La energía asignada promedió ' + nf(A.asig_prom) + '.'],
+      [nf(S.spot[5], 0) + ' · ' + nf(S.asig[5], 0) + ' · ' + nf(S.mat[5], 0), 'USD/MWh en junio para spot, asignada y MAT: tres precios según cómo compra cada demanda.']]) +
+    '<div style="height:16px"></div>' +
+    tj('', '', tabla(['Mes', 'Spot', 'Asignada', 'MAT', 'Spot − MAT'], MES13.map(function (m, i) { return [m, nf(sp[i]), nf(as[i]), nf(ma[i]), sg(sp[i] - ma[i])]; })
+      .concat([['Promedio ene–nov 2026', nf(A.spot_prom), nf(A.asig_prom), nf(A.mat_prom), sg(A.spot_prom - A.mat_prom)]]), true),
+      FVR + '. Valores en USD/MWh. Spot: monómico de energía, potencia, servicios y transporte. Asignada: costo monómico de la generación asignada. MAT: precio medio de los contratos.'));
+  marca('01', 'Un mismo mes, tres precios', p);
+  ch('g-tres', { grid: GRD, graphic: un('USD/MWh'), xAxis: ax(MES13, { axisLabel: { color: T2, fontSize: 13, interval: 0 } }), yAxis: ay({ max: 200 }),
+    series: [lin(sp, C.spot, { z: 4, markPoint: { data: [et([7, sp[7]], nf(sp[7]))] } }), lin(as, C.asig, { markPoint: { data: [et([7, as[7]], nf(as[7]))] } }), lin(ma, C.mat, { markPoint: { data: [et([7, ma[7]], nf(ma[7]), 'bottom')] } })] });
+
+  /* ---------------- 02 petróleo y gas ---------------- */
+  p = pg('02 · Petróleo y gas', sec('02', 'Las idas y vueltas del petróleo y el gas', 'El petróleo subió dos veces en el año: en marzo–abril y en septiembre–octubre. La primera suba llegó al precio de la energía porque el invierno se cubrió con gas importado y combustibles líquidos. La segunda casi no se notó: había agua, casi no se quemó gasoil y el gas de las centrales volvió a costar casi lo mismo que en verano.') +
+    tj('El petróleo marcó dos picos; el costo marginal, uno solo', 'Tres paneles con el mismo eje de tiempo y cada uno con su unidad. Promedios mensuales de 2026.', gr('g-pan', 690),
+      FVR + ' (el Brent es la serie de la EIA que publica CAMMESA). El resumen de noviembre informa solo el gas nacional (3,2 USD/MMBtu), por eso las líneas de gas llegan hasta octubre.') +
+    '<div class="fila f2">' +
+    tj('Dos tercios del gasto se fueron en cuatro meses', 'Gasto mensual en combustibles, MM USD. En naranja, mayo a agosto.', gr('g-gasto', 285)) +
+    tj('En junio, más de un tercio del gas fue importado', 'Gas consumido en centrales, MMm³/d.', ley([['Gas nacional', C.gasnac], ['Gas importado', C.gasimp]]) + gr('g-gas', 260)) + '</div>' +
+    notas([
+      [sg((S.brent[3] / S.brent[1] - 1) * 100, 0) + ' %', 'subió el Brent entre febrero (' + nf(S.brent[1]) + ') y abril (' + nf(S.brent[3]) + ' USD/bbl), antes del invierno.'],
+      [nf(S.c_gas_imp[5]) + ' MMm³/d', 'de gas importado en junio, a ' + nf(S.p_gas_imp[5]) + ' USD/MMBtu. El gasoil llegó a ' + nf(S.c_go[4], 0) + ' mil m³ en mayo.'],
+      [sg(A.gasto_inv_var, 0) + ' %', 'creció el gasto en combustibles de mayo a agosto frente a 2025: ' + nf(A.gasto_inv, 0) + ' contra ' + nf(A.gasto_inv_25, 0) + ' MM USD.']]));
+  marca('02', 'Las idas y vueltas del petróleo y el gas', p);
+  var tt = function (t, top) { return { text: t, left: 0, top: top, textStyle: { fontSize: 14.5, color: T2, fontWeight: 700 } }; };
+  var gx = function (i, l) { return ax(MES, { gridIndex: i, axisLabel: { show: l, color: T2, fontSize: 14, interval: 0 } }); };
+  var gy = function (i, x) { var o = ay(x || {}); o.gridIndex = i; o.splitNumber = 3; return o; };
+  ch('g-pan', { title: [tt('Petróleo Brent · USD/bbl', 0), tt('Gas natural en centrales · USD/MMBtu — línea llena: precio medio · trazos: gas importado', 234), tt('Costo marginal operado medio · USD/MWh', 468)],
+    grid: [{ left: 4, right: 22, top: 30, height: 172, containLabel: true }, { left: 4, right: 22, top: 264, height: 172, containLabel: true }, { left: 4, right: 22, top: 498, height: 172, containLabel: true }],
+    xAxis: [gx(0, false), gx(1, false), gx(2, true)], yAxis: [gy(0, { max: 150 }), gy(1), gy(2, { max: 240 })],
+    series: [lin(S.brent, C.brent, { xAxisIndex: 0, yAxisIndex: 0, areaStyle: { color: C.brent, opacity: 0.08 }, markPoint: { data: [et([3, S.brent[3]], nf(S.brent[3])), et([9, S.brent[9]], nf(S.brent[9]))] } }),
+      lin(S.p_gas, C.gasnac, { xAxisIndex: 1, yAxisIndex: 1, markPoint: { data: [et([5, S.p_gas[5]], nf(S.p_gas[5]), 'bottom')] } }),
+      lin(S.p_gas_imp, C.gasnac, { xAxisIndex: 1, yAxisIndex: 1, symbolSize: 6, lineStyle: { width: 2.2, type: [7, 5], color: C.gasnac }, markPoint: { data: [et([5, S.p_gas_imp[5]], nf(S.p_gas_imp[5]))] } }),
+      lin(S.cmo, C.cmo, { xAxisIndex: 2, yAxisIndex: 2, areaStyle: { color: C.cmo, opacity: 0.08 }, markPoint: { data: [et([5, S.cmo[5]], nf(S.cmo[5])), et([9, S.cmo[9]], nf(S.cmo[9]))] } })] });
+  ch('g-gasto', { grid: { left: 4, right: 10, top: 26, bottom: 4, containLabel: true }, xAxis: ax(MES, { axisLabel: { color: T2, fontSize: 13, interval: 0 } }), yAxis: ay({ max: 1000 }),
+    series: [{ type: 'bar', barMaxWidth: 28, data: S.gasto.map(function (v, i) { var inv = i >= 4 && i <= 7; return { value: v, itemStyle: { color: inv ? C.go : C.ctx, borderRadius: [4, 4, 0, 0] }, label: { show: inv, position: 'top', color: T1, fontSize: 13.5, fontWeight: 700, formatter: function (q) { return nf(q.value, 0); } } }; }) }] });
+  ch('g-gas', { grid: { left: 4, right: 10, top: 12, bottom: 4, containLabel: true }, xAxis: ax(MES, { axisLabel: { color: T2, fontSize: 13, interval: 0 } }), yAxis: ay({ max: 60 }),
+    series: [bar(S.c_gas_nac, C.gasnac, { stack: 'g', barMaxWidth: 28, itemStyle: { color: C.gasnac, borderColor: '#fff', borderWidth: 1 } }), bar(S.c_gas_imp, C.gasimp, { stack: 'g', barMaxWidth: 28, itemStyle: { color: C.gasimp, borderColor: '#fff', borderWidth: 1, borderRadius: [4, 4, 0, 0] } })] });
+
+  /* ---------------- 03 generación ---------------- */
+  var FUE = [['g_nuc', 'Nuclear', C.nuc], ['g_ter', 'Térmica', C.ter], ['g_hid', 'Hidráulica > 50 MW', C.hid], ['g_ley', 'Renovable', C.ley], ['g_imp', 'Importación', C.imp]];
+  var ORD = [1, 2, 3, 0, 4].map(function (j) { return FUE[j]; });
+  var impInv = sum(S.g_imp.slice(4, 8));
+  p = pg('03 · Generación', sec('03', 'Con qué se generó', 'La térmica cubrió seis de cada diez MWh en verano y poco más de un tercio en octubre. Entre una punta y la otra cambió el agua: la hidráulica de más de 50 MW generó en octubre casi el triple que en febrero.') +
+    tj('Desde agosto, más agua y menos térmica', 'Oferta mensual por fuente, GWh.', ley(ORD.map(function (f) { return [f[1], f[2]]; })) + gr('g-gen', 500) +
+      '<div style="font-size:14.5px; color:#5C6B66; margin-top:10px">Enero a noviembre de 2026, participación en la oferta (' + nf(A.oferta, 0) + ' GWh)</div><div class="seg">' + ORD.map(function (f) { return '<div style="flex:0 0 ' + A[f[0] + '_pct'] + '%;background:' + f[2] + '"></div>'; }).join('') + '</div>' +
+      '<div class="ley" style="margin-top:8px">' + ORD.map(function (f) { return '<span><i style="background:' + f[2] + '"></i>' + f[1] + ' <b>' + nf(A[f[0] + '_pct']) + ' %</b></span>'; }).join('') + '</div>') +
+    notas([
+      [nf(A.ter_pct_max) + ' % → ' + nf(A.ter_pct_min) + ' %', 'fue la participación térmica en la oferta entre febrero y octubre, el máximo y el mínimo del año.'],
+      ['× ' + nf(S.g_hid[9] / S.g_hid[1]), 'creció la hidráulica de más de 50 MW entre febrero (' + nf(S.g_hid[1], 0) + ' GWh) y octubre (' + nf(S.g_hid[9], 0) + ' GWh).'],
+      [nf(impInv, 0) + ' GWh', 'se importaron entre mayo y agosto, el ' + nf(impInv / A.g_imp * 100, 0) + ' % de la importación de enero a noviembre.']]) +
+    '<div style="height:16px"></div>' +
+    tj('', '', tabla(['Mes', 'Térmica', 'Hidráulica > 50 MW', 'Renovable', 'Nuclear', 'Importación', 'Oferta total', 'Térmica %'],
+      MES.map(function (m, i) { return [May(MESL[i]), nf(S.g_ter[i], 0), nf(S.g_hid[i], 0), nf(S.g_ley[i], 0), nf(S.g_nuc[i], 0), nf(S.g_imp[i], 0), nf(S.oferta[i], 0), nf(S.g_ter[i] / S.oferta[i] * 100)]; })
+        .concat([['Total ene–nov', nf(A.g_ter, 0), nf(A.g_hid, 0), nf(A.g_ley, 0), nf(A.g_nuc, 0), nf(A.g_imp, 0), nf(A.oferta, 0), nf(A.g_ter_pct)]]), true),
+      FVR + '. Valores en GWh. «Renovable» es la generación de las leyes 26.190 y 27.191 (eólica, solar, bioenergías e hidráulica de hasta 50 MW). En la base de CAMMESA, la suma por fuente de enero difiere 3,4 GWh de la oferta total (0,02 %).'));
+  marca('03', 'Con qué se generó', p);
+  ch('g-gen', { grid: { left: 4, right: 22, top: 30, bottom: 4, containLabel: true }, graphic: un('GWh'), xAxis: ax(MES), yAxis: ay(),
+    series: FUE.map(function (f, j) { return bar(S[f[0]], f[2], { stack: 's', barMaxWidth: 46, itemStyle: { color: f[2], borderColor: '#fff', borderWidth: 1, borderRadius: j === 4 ? [4, 4, 0, 0] : 0 } }); }) });
+
+  /* ---------------- 04 demanda ---------------- */
+  var vd = MES.map(function (m, i) { return (S.dem[i] / Y.dem[i] - 1) * 100; });
+  var imax = S.potmax.indexOf(Math.max.apply(null, S.potmax.filter(function (x) { return x != null; })));
+  p = pg('04 · Demanda', sec('04', 'Cuánto se consumió', 'La demanda de enero a noviembre quedó algo por encima de la de 2025, con un verano más bajo y un mayo mucho más alto que los del año anterior.') +
+    inds([['Demanda ene–nov', nf(A.dem, 0), 'GWh', sg(A.dem_var) + ' % vs. 2025 (' + nf(A.dem_25, 0) + ' GWh)'], ['Mayor suba interanual', sg(vd[4]), '%', 'mayo, con frío: ' + nf(S.dem[4], 0) + ' GWh'], ['Potencia máxima del año', nf(S.potmax[imax], 0), 'MW', MESL[imax] + ' · récord vigente: 30.257 MW (10-02-2025)']], 3) +
+    '<div class="fila f75">' +
+    tj('La demanda creció en ocho de los once meses', 'Demanda mensual del MEM, GWh.', ley([['2025', C.ctx], ['2026', C.pos]]) + gr('g-dem', 560)) +
+    tj('Mayo fue el mes que más se apartó de 2025', 'Variación interanual de la demanda, %.', gr('g-dv', 584), 'Azul: meses por encima de 2025. Naranja: por debajo.') + '</div>' +
+    '<div style="height:16px"></div>' +
+    tj('', '', tabla(['Mes', 'Demanda 2025 (GWh)', 'Demanda 2026 (GWh)', 'Variación', 'Diferencia (GWh)', 'Potencia máxima 2026 (MW)'],
+      MES.map(function (m, i) { return [May(MESL[i]), nf(Y.dem[i], 0), nf(S.dem[i], 0), sg(vd[i]) + ' %', sg(S.dem[i] - Y.dem[i], 0), nf(S.potmax[i], 0)]; })
+        .concat([['Total ene–nov', nf(A.dem_25, 0), nf(A.dem, 0), sg(A.dem_var) + ' %', sg(A.dem - A.dem_25, 0), '']]), true),
+      FVR + '. Potencia máxima bruta de cada mes; s/d: dato no informado en el resumen de noviembre.'));
+  marca('04', 'Cuánto se consumió', p);
+  ch('g-dem', { grid: { left: 4, right: 14, top: 30, bottom: 4, containLabel: true }, graphic: un('GWh'), xAxis: ax(MES), yAxis: ay(), series: [bar(Y.dem.slice(0, 11), C.ctx, { barMaxWidth: 20, barGap: '12%' }), bar(S.dem, C.pos, { barMaxWidth: 20 })] });
+  ch('g-dv', { grid: { left: 4, right: 14, top: 30, bottom: 4, containLabel: true }, graphic: un('% interanual'), xAxis: ax(MES, { axisLine: { show: false }, axisLabel: { color: T2, fontSize: 13, interval: 0 } }),
+    yAxis: ay({ min: -12, max: 14, interval: 4, axisLabel: { color: T2, fontSize: 14, formatter: function (x) { return sg(x, 0); } } }),
+    series: [{ type: 'bar', barMaxWidth: 26, data: vd.map(function (x) { return { value: Math.round(x * 10) / 10, itemStyle: { color: x >= 0 ? C.pos : C.neg, borderRadius: x >= 0 ? [4, 4, 0, 0] : [0, 0, 4, 4] }, label: { show: Math.abs(x) >= 5, position: x >= 0 ? 'top' : 'bottom', color: T1, fontSize: 13.5, fontWeight: 700, formatter: function (q) { return sg(q.value); } } }; }),
+      markLine: { silent: true, symbol: 'none', label: { show: false }, lineStyle: { color: T3, width: 1, type: 'solid' }, data: [{ yAxis: 0 }] } }] });
+
+  /* ---------------- 05 tres mercados en energía ---------------- */
+  var a13 = Y.m_asig_nov_dic.concat(S.m_asig), m13 = Y.m_mat_nov_dic.concat(S.m_mat), s13 = Y.m_spot_nov_dic.concat(S.m_spot), o13 = a13.map(function (x, i) { return x + m13[i] + s13[i]; });
+  var MK = [['Asignada', a13, C.asig], ['Contratos (MAT)', m13, C.mat], ['Spot', s13, C.spot]];
+  p = pg('05 · Tres mercados', sec('05', 'Los tres mercados de la Res. 400, en energía', 'La generación asignada (contratos de abastecimiento del MEM, hidráulicas de concesión nacional, binacionales, nucleares e importación) va primero a la demanda de las distribuidoras. Lo que no se asigna ni se contrata se liquida en el spot. Cuánto pesa cada mercado cambia con el agua y con los contratos que se van firmando.') +
+    tj('El spot pasó de cuatro de cada diez MWh a uno de cada cuatro', 'Energía liquidada en cada mercado, % de la oferta, noviembre de 2025 a noviembre de 2026.', ley(MK.map(function (f) { return [f[0], f[2]]; })) + gr('g-mer', 560)) +
+    notas([
+      [nf(A.spot_share_ene, 0) + ' % → ' + nf(A.spot_share_oct, 0) + ' %', 'de la oferta se liquidó en el spot en enero y en octubre. Con más agua asignada a la demanda, el spot se achica.'],
+      [sg(A.mat_var, 0) + ' %', 'creció la energía contratada en el MAT entre noviembre de 2025 (' + nf(A.mat_nov25, 0) + ' GWh) y noviembre de 2026 (' + nf(A.mat_nov26, 0) + ' GWh).'],
+      [nf(S.m_asig[10] / S.oferta[10] * 100) + ' %', 'de la oferta de noviembre fue generación asignada a la demanda de las distribuidoras.']]) +
+    '<div style="height:16px"></div>' +
+    tj('', '', tabla(['Mes', 'Asignada (GWh)', 'MAT (GWh)', 'Spot (GWh)', 'Total (GWh)', 'Asignada %', 'MAT %', 'Spot %'],
+      MES13.map(function (m, i) { return [m, nf(a13[i], 0), nf(m13[i], 0), nf(s13[i], 0), nf(o13[i], 0), nf(a13[i] / o13[i] * 100), nf(m13[i] / o13[i] * 100), nf(s13[i] / o13[i] * 100)]; })),
+      FVR + '. El spot incluye la autogeneración. Marco: Res. SE 400/2025, arts. 3, 4 y 5 y Anexo I.'));
+  marca('05', 'Los tres mercados de la Res. 400, en energía', p);
+  ch('g-mer', { grid: { left: 4, right: 22, top: 30, bottom: 4, containLabel: true }, graphic: un('% de la oferta'), xAxis: ax(MES13, { axisLabel: { color: T2, fontSize: 13, interval: 0 } }), yAxis: ay({ max: 100 }),
+    series: MK.map(function (f, j) { return bar(f[1].map(function (v, i) { return Math.round(v / o13[i] * 1000) / 10; }), f[2], { stack: 'm', barMaxWidth: 46, itemStyle: { color: f[2], borderColor: '#fff', borderWidth: 1, borderRadius: j === 2 ? [4, 4, 0, 0] : 0 },
+      label: { show: true, position: 'inside', color: '#fff', fontSize: 12.5, fontWeight: 700, formatter: function (q) { return q.value >= 9 ? nf(q.value, 0) : ''; } } }); }) });
+
+  /* ---------------- 06 mes a mes: una página por mes ---------------- */
+  function vtx(v) { return v >= 0.05 ? 'subió ' + nf(v) + ' %' : v <= -0.05 ? 'bajó ' + nf(-v) + ' %' : 'se mantuvo'; }
+  var IND = [
+    ['Monómico spot', 'USD/MWh', S.spot, 1, Y.spot[11], Y.spot], ['Costo de la energía asignada', 'USD/MWh', S.asig, 1, Y.asig_nov_dic[1]], ['Precio medio de contratos (MAT)', 'USD/MWh', S.mat, 1, Y.mat_nov_dic[1]],
+    ['Costo marginal operado medio', 'USD/MWh', S.cmo, 1], ['Petróleo Brent', 'USD/bbl', S.brent, 1], ['Gas: precio medio en centrales', 'USD/MMBtu', S.p_gas, 1], ['Gas importado: precio', 'USD/MMBtu', S.p_gas_imp, 1],
+    ['Gasoil: precio', 'USD/m³', S.p_go, 0], ['Gas consumido en centrales', 'MMm³/d', S.c_gas, 1], ['de origen importado', 'MMm³/d', S.c_gas_imp, 1, null, null, 1, 1], ['Gasoil consumido', 'mil m³', S.c_go, 1, null, null, 1],
+    ['Fuel oil consumido', 'mil t', S.c_fo, 1, null, null, 1], ['Gasto en combustibles', 'MM USD', S.gasto, 0, Y.gasto[11], Y.gasto], ['Demanda', 'GWh', S.dem, 0, Y.dem[11], Y.dem], ['Potencia máxima bruta', 'MW', S.potmax, 0],
+    ['Generación eólica', 'GWh', S.g_eo, 0], ['Generación solar', 'GWh', S.g_fv, 0], ['Tipo de cambio', '$/USD', S.tc, 0]];
+  var GEN = [['g_ter', 'Térmica', C.ter], ['g_hid', 'Hidráulica > 50 MW', C.hid], ['g_ley', 'Renovable', C.ley], ['g_nuc', 'Nuclear', C.nuc], ['g_imp', 'Importación', C.imp]];
+  var MKM = [['m_asig', 'Asignada', C.asig], ['m_mat', 'Contratos (MAT)', C.mat], ['m_spot', 'Spot', C.spot]];
+  MES.forEach(function (m, i) {
+    var ant = i ? S.spot[i - 1] : Y.spot[11], nant = i ? MESL[i - 1] : 'diciembre de 2025';
+    var lect = 'El spot promedió <b>' + nf(S.spot[i]) + ' USD/MWh</b>: ' + vtx((S.spot[i] / ant - 1) * 100) + ' respecto de ' + nant + ' y ' + vtx((S.spot[i] / Y.spot[i] - 1) * 100) + ' frente a ' + MESL[i] + ' de 2025. ' +
+      'La térmica aportó ' + nf(S.g_ter[i] / S.oferta[i] * 100) + ' % de la oferta y la hidráulica de más de 50 MW, ' + nf(S.g_hid[i] / S.oferta[i] * 100) + ' %. ' +
+      'Las centrales consumieron ' + nf(S.c_gas[i]) + ' MMm³/d de gas (' + nf(S.c_gas_imp[i]) + ' importado) y ' + nf(S.c_go[i]) + ' mil m³ de gasoil; el gasto en combustibles fue de ' + nf(S.gasto[i], 0) + ' MM USD.';
+    var filas = IND.map(function (r) {
+      var v = r[2][i], pa = i ? r[2][i - 1] : (r[4] == null ? null : r[4]), ia = r[5] ? r[5][i] : null, d = r[3];
+      var var1 = (v == null || pa == null) ? '—' : r[6] ? sg(v - pa, d) : (pa ? sg((v / pa - 1) * 100) + ' %' : '—');
+      var var2 = (v == null || ia == null) ? '—' : sg((v / ia - 1) * 100) + ' %';
+      return ['<span' + (r[7] ? ' style="padding-left:16px; color:#5C6B66"' : '') + '>' + r[0] + '</span>', '<span style="color:#8A9792">' + r[1] + '</span>', '<b>' + nf(v, d) + '</b>', pa == null ? '—' : nf(pa, d), var1, ia == null ? '—' : nf(ia, d), var2];
+    });
+    var hs = HITOS.filter(function (h) { return h.m === i; });
+    var p = pg('06 · Mes a mes · ' + MESL[i], '<div class="sec" style="margin-bottom:10px"><span class="n">06</span><span style="font-size:17px; color:#5C6B66; letter-spacing:.04em">Mes a mes</span></div>' +
+      '<div class="mesnav">' + MES.map(function (x, j) { return '<span' + (j === i ? ' class="on"' : '') + '>' + x + '</span>'; }).join('') + '</div>' +
+      '<div class="mt">' + May(MESL[i]) + ' de 2026</div><p class="lect">' + lect + '</p>' +
+      inds([
+        ['Monómico spot', nf(S.spot[i]), 'USD/MWh', sg((S.spot[i] / Y.spot[i] - 1) * 100) + ' % vs. ' + MES[i] + '-25'],
+        ['Asignada · MAT', nf(S.asig[i]) + ' · ' + nf(S.mat[i]), '', 'USD/MWh · costo asignado y precio de contratos'],
+        ['Costo marginal medio', nf(S.cmo[i]), 'USD/MWh', 'Brent: ' + nf(S.brent[i]) + ' USD/bbl'],
+        ['Demanda', nf(S.dem[i], 0), 'GWh', sg(vd[i]) + ' % interanual' + (S.potmax[i] ? ' · pico ' + nf(S.potmax[i], 0) + ' MW' : '')]], 4) +
+      '<div class="fila f75">' +
+      tj('El mes en el año', 'Monómico spot, USD/MWh. El punto marcado es ' + MESL[i] + '; la línea de trazos es 2025.', gr('g-m' + i, 205)) +
+      tj('Qué pasó', '', '<ul class="que">' + (hs.length ? hs.map(function (h) { return '<li><div class="ff">' + h.f + ' · ' + KN[h.k] + '</div><b>' + h.t + '</b>' + (hs.length === 1 ? h.x.split('. ').slice(0, 3).join('. ').replace(/\.?$/, '.') : (hs.length === 2 && h.x.split('. ')[0].length < 150 ? h.x.split('. ')[0].replace(/\.?$/, '.') : '')) + '</li>'; }).join('') : '<li>Sin hitos regulatorios ni de combustibles relevados para este mes.</li>') + '</ul>') + '</div>' +
+      '<div class="fila f2">' +
+      tj('Con qué se generó', 'Oferta del mes: ' + nf(S.oferta[i], 0) + ' GWh.', GEN.map(function (f) { var pc = S[f[0]][i] / S.oferta[i] * 100; return '<div class="bar"><span>' + f[1] + '</span><span class="b"><i style="width:' + (pc / 65 * 100).toFixed(1) + '%;background:' + f[2] + '"></i></span><span class="n">' + nf(S[f[0]][i], 0) + ' GWh</span><span class="p">' + nf(pc) + ' %</span></div>'; }).join('')) +
+      tj('En qué mercado se liquidó', 'Res. SE 400/2025.', '<div class="seg" style="height:34px; margin:10px 0 12px">' + MKM.map(function (f) { return '<div style="flex:0 0 ' + (S[f[0]][i] / S.oferta[i] * 100).toFixed(2) + '%;background:' + f[2] + '"></div>'; }).join('') + '</div>' +
+        MKM.map(function (f) { return '<div class="bar" style="grid-template-columns:22px 1fr 100px 64px"><i style="width:16px;height:10px;border-radius:2px;background:' + f[2] + ';display:inline-block"></i><span>' + f[1] + '</span><span class="n">' + nf(S[f[0]][i], 0) + ' GWh</span><span class="p">' + nf(S[f[0]][i] / S.oferta[i] * 100) + ' %</span></div>'; }).join('')) + '</div>' +
+      '<div style="height:16px"></div>' +
+      tj('Indicadores del mes', '', '<div class="tm">' + tabla(['Indicador', 'Unidad', May(MES[i]) + '-26', i ? May(MES[i - 1]) + '-26' : 'Dic-25', 'Variación', May(MES[i]) + '-25', 'Var. interanual'], filas) + '</div>',
+        FVR + '. s/d: dato no informado en el resumen de noviembre. —: sin dato de comparación cargado. En los consumos de gas importado, gasoil y fuel oil la variación es la diferencia en la misma unidad.'));
+    if (!i) marca('06', 'Mes a mes: una página por mes, de enero a noviembre', p);
+    ch('g-m' + i, { grid: { left: 4, right: 20, top: 30, bottom: 4, containLabel: true }, xAxis: ax(MES, { axisLabel: { color: T2, fontSize: 13, interval: 0 } }), yAxis: ay({ max: 240, interval: 80 }),
+      series: [lin(S.spot, '#F8B694', { symbolSize: 6, lineStyle: { width: 2.4, color: '#F8B694' }, areaStyle: { color: C.spot, opacity: 0.07 },
+        markPoint: { data: [{ coord: [i, S.spot[i]], symbol: 'circle', symbolSize: 16, itemStyle: { color: C.spot, borderColor: '#fff', borderWidth: 3 }, label: { show: true, formatter: nf(S.spot[i]), position: i === 5 ? 'right' : 'top', distance: 9, fontSize: 15, fontWeight: 700, color: T1 } }] } }),
+        lin(Y.spot.slice(0, 11), C.ctx, { symbol: 'none', lineStyle: { width: 2, type: [6, 4], color: C.ctx } })] });
+  });
+
+  /* ---------------- 07 regulación (dos páginas) ---------------- */
+  function lt(a) { return '<div class="tj" style="padding-top:20px"><ul class="lt">' + a.map(function (h) { return '<li class="' + h.k + '"><div class="ff">' + h.f + '<span class="ins">' + KN[h.k] + '</span></div><h4>' + h.t + '</h4><p>' + h.x + '</p><div class="fu">Fuente: ' + fuHtml(h.fu) + '</div></li>'; }).join('') + '</ul></div>'; }
+  var corte = 8;
+  p = pg('07 · Regulación', sec('07', 'La regulación de 2026, en orden', 'Las resoluciones de la Secretaría de Energía que movieron las reglas y los precios del MEM, junto con los hechos de combustibles y de mercado que las explican. Cada entrada lleva su fuente.') + lt(HITOS.slice(0, corte)));
+  marca('07', 'La regulación de 2026, en orden', p);
+  pg('07 · Regulación', sec('07', 'La regulación de 2026, en orden <span style="font-size:20px; color:#8A9792; font-weight:400">(continuación)</span>', '') + '<div style="height:10px"></div>' + lt(HITOS.slice(corte)));
+
+  /* ---------------- 08 lo que viene ---------------- */
+  p = pg('08 · Lo que viene', sec('08', 'Lo que viene en 2027', 'Lo que ya está escrito en resoluciones o previsto en la programación de CAMMESA. Son fechas y valores previstos, no hechos.') + document.getElementById('t-y2027').innerHTML);
+  marca('08', 'Lo que viene en 2027', p);
+
+  /* ---------------- 09 fuentes ---------------- */
+  p = pg('09 · Fuentes y método', sec('09', 'Fuentes y método', '') + '<div style="height:8px"></div><div class="fuentes">' + document.getElementById('t-fuentes').innerHTML + '</div>' +
+    '<div class="colofon"><b>Versión interactiva y datos.</b> Los gráficos con detalle al pasar el cursor, las tablas descargables en CSV y los enlaces a cada resolución están en <a href="https://mmollebach.github.io/precios-mem/2026/">mmollebach.github.io/precios-mem/2026</a>. La serie mensual de precios energizados del DTE desde 2020 está en <a href="https://mmollebach.github.io/precios-mem/">mmollebach.github.io/precios-mem</a>.<br><br>Elaboración propia. No es un documento oficial de CAMMESA ni de la Secretaría de Energía. Edición del ' + D.generado + '; último dato: ' + D.ultimo + '.</div>');
+  marca('09', 'Fuentes y método', p);
+
+  /* ---------------- numeración, índice y gráficos ---------------- */
+  var pgs = document.querySelectorAll('.pg'), tot = pgs.length;
+  Array.prototype.forEach.call(pgs, function (el, i) { var n = el.querySelector('.np'); if (n) n.textContent = (i + 1) + ' / ' + tot; });
+  document.getElementById('ix').innerHTML = IX.map(function (x) { var n = Array.prototype.indexOf.call(pgs, x[2]) + 1; return '<div><span>' + (x[0] ? '<b>' + x[0] + '</b>' : '<b>&nbsp;&nbsp;&nbsp;&nbsp;</b>') + x[1].replace(/: una página.*/, '') + '</span><span>' + n + '</span></div>'; }).join('');
+  pend.forEach(function (f) { f(); });
+  window.__desborde = Array.prototype.map.call(pgs, function (el) { var c = el.querySelector('.cu'); return c.scrollHeight - c.clientHeight; });
+  window.__listo = true;
+})();
+</script>
+</body>
+</html>
