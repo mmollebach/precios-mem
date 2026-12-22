@@ -11,6 +11,8 @@ html,body{margin:0; padding:0; background:#fff; font:17px/1.45 Arial, Helvetica,
 a{color:#3A7060}
 .pg{width:1240px; height:1754px; position:relative; overflow:hidden; background:#F4F6F5; page-break-after:always; break-after:page; display:flex; flex-direction:column}
 .pg:last-child{page-break-after:auto; break-after:auto}
+.wm{position:absolute; left:50%; top:52%; transform:translate(-50%,-50%) rotate(-32deg); font:700 78px Arial, Helvetica, sans-serif; letter-spacing:.08em; color:#2C584E; opacity:.075; white-space:nowrap; pointer-events:none; z-index:5}
+.por .wm{color:#fff; opacity:.06}
 .cab{height:86px; flex:none; background:#2C584E; color:#fff; display:flex; align-items:center; gap:20px; padding:0 56px}
 .cab .m{display:flex; flex-direction:column; align-items:center}
 .cab img{height:50px; display:block}
@@ -142,7 +144,7 @@ table.t td.sb{padding-left:26px; color:#5C6B66}
   function pg(etq, cuerpo, cls) {
     var d = document.createElement('div'); d.className = 'pg ' + (cls || '');
     d.innerHTML = '<div class="cab"><div class="m"><img src="' + window.LOGO + '" alt=""><span>ING. MARCELO MOLLE</span></div><div class="t">Mercado eléctrico argentino · Resumen 2026</div><div class="e">' + etq + '</div></div>' +
-      '<div class="cu">' + cuerpo + '</div><div class="pie"><span>MEB Ingeniería · Proyectos Eléctricos — Ing. Marcelo Molle · Datos públicos de CAMMESA, enero a noviembre de 2026</span><span class="np"></span></div>';
+      '<div class="cu">' + cuerpo + '</div><div class="pie"><span>© 2026 MEB Ingeniería · Ing. Marcelo Molle — Elaboración propia con datos públicos de CAMMESA. Prohibida la reproducción total o parcial sin autorización (Ley 11.723).</span><span class="np"></span></div><div class="wm">MEB INGENIERÍA · ING. MARCELO MOLLE</div>';
     libro.appendChild(d); return d;
   }
   function sec(n, t, intro) { return '<div class="sec"><span class="n">' + n + '</span><h2>' + t + '</h2></div>' + (intro ? '<p class="in">' + intro + '</p>' : ''); }
@@ -171,7 +173,7 @@ table.t td.sb{padding-left:26px; color:#5C6B66}
     '<h1>De <em>' + nf(S.spot[0], 0) + '</em> a <em>' + nf(S.spot[5], 0) + '</em> y de vuelta a <em>' + nf(S.spot[10], 0) + '</em> USD/MWh</h1>' +
     '<p class="b">El año del Mercado Eléctrico Mayorista en datos: precios, petróleo y gas, generación, demanda, los tres mercados de la Res. SE 400/2025, un resumen de cada mes, la regulación del año y lo que ya tiene fecha para 2027.</p>' +
     '<div class="g" id="g-por" style="height:330px; margin-top:30px"></div><div class="ix" id="ix"></div></div>' +
-    '<div class="pp"><span>Elaboración propia con datos públicos de CAMMESA<br>Enero a noviembre de 2026 · edición del ' + D.generado + '</span><span style="text-align:right">Versión interactiva<br><b style="color:#fff">mmollebach.github.io/precios-mem/2026</b></span></div>';
+    '<div class="pp"><span>© 2026 MEB Ingeniería · Ing. Marcelo Molle<br>Elaboración propia con datos públicos de CAMMESA<br>Enero a noviembre de 2026 · edición del ' + D.generado + '</span><span style="text-align:right">Versión interactiva<br><b style="color:#fff">mmollebach.github.io/precios-mem/2026</b></span></div><div class="wm">MEB INGENIERÍA · ING. MARCELO MOLLE</div>';
   libro.appendChild(por);
   ch('g-por', { grid: { left: 20, right: 30, top: 50, bottom: 30 },
     xAxis: { type: 'category', data: MES, axisLine: { lineStyle: { color: 'rgba(255,255,255,.35)' } }, axisTick: { show: false }, axisLabel: { color: '#DCE6E2', fontSize: 16, interval: 0 } }, yAxis: { type: 'value', show: false, max: 215 },
@@ -364,7 +366,7 @@ table.t td.sb{padding-left:26px; color:#5C6B66}
 
   /* ---------------- 09 fuentes ---------------- */
   p = pg('09 · Fuentes y método', sec('09', 'Fuentes y método', '') + '<div style="height:8px"></div><div class="fuentes">' + document.getElementById('t-fuentes').innerHTML + '</div>' +
-    '<div class="colofon"><b>Versión interactiva y datos.</b> Los gráficos con detalle al pasar el cursor, las tablas descargables en CSV y los enlaces a cada resolución están en <a href="https://mmollebach.github.io/precios-mem/2026/">mmollebach.github.io/precios-mem/2026</a>. La serie mensual de precios energizados del DTE desde 2020 está en <a href="https://mmollebach.github.io/precios-mem/">mmollebach.github.io/precios-mem</a>.<br><br>Elaboración propia. No es un documento oficial de CAMMESA ni de la Secretaría de Energía. Edición del ' + D.generado + '; último dato: ' + D.ultimo + '.</div>');
+    '<div class="colofon"><b>Versión interactiva y datos.</b> Los gráficos con detalle al pasar el cursor, las tablas descargables en CSV y los enlaces a cada resolución están en <a href="https://mmollebach.github.io/precios-mem/2026/">mmollebach.github.io/precios-mem/2026</a>. La serie mensual de precios energizados del DTE desde 2020 está en <a href="https://mmollebach.github.io/precios-mem/">mmollebach.github.io/precios-mem</a>.<br><br>Elaboración propia. No es un documento oficial de CAMMESA ni de la Secretaría de Energía. Edición del ' + D.generado + '; último dato: ' + D.ultimo + '.<br><br><b>Derechos.</b> © 2026 MEB Ingeniería · Ing. Marcelo Molle. Elaboración propia con datos públicos de CAMMESA. Se permite citar con mención de la fuente; prohibida la reproducción total o parcial sin autorización (Ley 11.723).</div>');
   marca('09', 'Fuentes y método', p);
 
   /* ---------------- numeración, índice y gráficos ---------------- */

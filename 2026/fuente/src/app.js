@@ -128,12 +128,14 @@
     return o;
   }
   function conUnidad(opt) {
-    var y = opt.yAxis;
-    if (y && !Array.isArray(y) && y._un) {
-      var leg = !(opt.legend && opt.legend.show === false);
-      opt.graphic = [{ type: 'text', left: 4, top: leg ? 30 : 6, silent: true, style: { text: y._un, fill: T3, fontSize: 11.5, fontFamily: 'Arial, Helvetica, sans-serif' } }];
+    var y = opt.yAxis, leg = !(opt.legend && opt.legend.show === false), uno = y && !Array.isArray(y);
+    // marca de agua dentro de cada gráfico: queda en las capturas de pantalla
+    var gph = [{ type: 'text', right: 24, top: uno ? (leg ? 60 : 36) : 6, silent: true, z: 0, style: { text: '© MEB Ingeniería · Ing. Marcelo Molle', fill: '#B4BFBB', fontSize: 10.5, fontFamily: 'Arial, Helvetica, sans-serif' } }];
+    if (uno && y._un) {
+      gph.push({ type: 'text', left: 4, top: leg ? 30 : 6, silent: true, style: { text: y._un, fill: T3, fontSize: 11.5, fontFamily: 'Arial, Helvetica, sans-serif' } });
       opt.grid = Object.assign({}, opt.grid, { top: leg ? 56 : 32 });
     }
+    opt.graphic = gph;
     return opt;
   }
   function crear(id, opt) {

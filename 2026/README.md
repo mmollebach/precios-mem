@@ -38,3 +38,7 @@ Página interactiva con el año del Mercado Eléctrico Mayorista (MEM) en datos:
 - El monómico spot (Variables Relevantes) no es el mismo indicador que los «precios mensuales energizados» del DTE.
 - Antes de noviembre de 2025 no existía la separación en tres mercados: la comparación del spot con 2025 es orientativa.
 - Los valores de noviembre de 2026 salen del resumen mensual y pueden ajustarse con la base definitiva.
+
+## Derechos
+
+© 2026 MEB Ingeniería · Ing. Marcelo Molle. Elaboración propia con datos públicos de CAMMESA. Se permite citar con mención de la fuente; prohibida la reproducción total o parcial sin autorización (Ley 11.723). Los datos de base son públicos y pertenecen a sus fuentes (CAMMESA, Boletín Oficial); el aviso alcanza a la elaboración: textos, análisis, gráficos, diseño y código.

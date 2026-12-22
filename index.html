@@ -111,6 +111,9 @@
   #tip b{color:#FBE4DE}
   tr.hov:hover td{background:#e2ece6}
   tr.hov:hover td.val{background:#d5e3da}
+  /* marca de agua y aviso de derechos */
+  body::after{content:"MEB INGENIER\CD A \B7  ING. MARCELO MOLLE";position:fixed;left:50%;top:54%;transform:translate(-50%,-50%) rotate(-28deg);font:700 clamp(24px,5.2vw,70px) Arial,sans-serif;letter-spacing:.08em;color:#2C584E;opacity:.06;white-space:nowrap;pointer-events:none;user-select:none;z-index:20}
+  .copy{margin-top:14px;font-size:11.5px;line-height:1.5;color:#b9cbc0;text-align:center}
 </style>
 </head>
 <body data-palette="#296E46,#E74433">
@@ -155,6 +158,7 @@
     <div class="note" id="fNote"></div>
     <div style="text-align:right;font-weight:700;color:#dce8df">MEB Ingenier&iacute;a &middot; Proyectos El&eacute;ctricos</div>
   </div>
+  <div class="copy">&copy; 2026 MEB Ingenier&iacute;a &middot; Ing. Marcelo Molle. Elaboraci&oacute;n propia con datos p&uacute;blicos de CAMMESA. Se permite citar con menci&oacute;n de la fuente; prohibida la reproducci&oacute;n total o parcial sin autorizaci&oacute;n (Ley 11.723).</div>
 </div>
 
 <div id="tip"></div>

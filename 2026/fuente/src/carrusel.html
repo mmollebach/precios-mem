@@ -9,6 +9,9 @@
 html,body{margin:0; padding:0; background:#fff; font-family:Arial, Helvetica, sans-serif; color:#1F2B28; -webkit-print-color-adjust:exact; print-color-adjust:exact}
 .s{width:1080px; height:1350px; position:relative; overflow:hidden; background:#F4F6F5; page-break-after:always; break-after:page; display:flex; flex-direction:column}
 .s:last-child{page-break-after:auto; break-after:auto}
+.wm{position:absolute; left:50%; top:54%; transform:translate(-50%,-50%) rotate(-38deg); font:700 62px Arial, Helvetica, sans-serif; letter-spacing:.08em; color:#2C584E; opacity:.075; white-space:nowrap; pointer-events:none; z-index:5}
+.s.p .wm{color:#fff; opacity:.06}
+.pie b{color:#5C6B66}
 .top{height:104px; background:#2C584E; color:#fff; display:flex; align-items:center; padding:0 48px; gap:22px; flex:none}
 .top .m{display:flex; flex-direction:column; align-items:center}
 .top img{height:60px; display:block}
@@ -229,6 +232,13 @@ ul.l span{font-size:23px; color:#5C6B66; line-height:1.35; display:block; margin
   mk('g5', { grid: { left: 8, right: 34, top: 44, bottom: 6, containLabel: true }, xAxis: ax(M13, { axisLabel: { color: T2, fontSize: 18, interval: 0 } }), yAxis: ay({ max: 240, interval: 40 }),
     series: [lin(sp, '#f47230', { z: 4, markPoint: { data: [et([7, sp[7]], nf(sp[7]), 'top')] } }), lin(as, '#257de0', { symbolSize: 10, markPoint: { data: [et([7, as[7]], nf(as[7]), 'top')] } }), lin(ma, '#00b894', { symbolSize: 10, markPoint: { data: [et([7, ma[7]], nf(ma[7]), 'bottom')] } })] });
   kp('k5', [['Promedio ene–nov', nf(A.spot_prom, 0) + ' · ' + nf(A.asig_prom, 0) + ' · ' + nf(A.mat_prom, 0), '', 'spot · asignada · MAT, USD/MWh'], ['Spot más barato que el MAT', A.meses_spot_menor_mat + ' de 11', 'meses', 'en promedio el spot costó ' + nf(A.spot_prom - A.mat_prom, 0) + ' USD/MWh más'], ['Contratos (MAT)', sg(A.mat_var, 0), '%', 'noviembre: ' + nf(A.mat_nov25, 0) + ' → ' + nf(A.mat_nov26, 0) + ' GWh']]);
+  /* marca de agua y aviso de derechos en todas las láminas */
+  Array.prototype.forEach.call(document.querySelectorAll('.s'), function (el, i) {
+    var w = document.createElement('div'); w.className = 'wm'; w.textContent = 'MEB INGENIERÍA · ING. MARCELO MOLLE'; el.appendChild(w);
+    var pie = el.querySelector('.pie');
+    if (i === 0) pie.firstElementChild.innerHTML += '<br>© 2026 MEB Ingeniería · Ing. Marcelo Molle';
+    else if (pie.textContent.indexOf('©') < 0) pie.innerHTML += ' <b>© 2026 MEB Ingeniería · Ing. Marcelo Molle. Prohibida la reproducción sin autorización.</b>';
+  });
   window.__listo = true;
 })();
 </script>
