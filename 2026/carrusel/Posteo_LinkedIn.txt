@@ -1,0 +1,29 @@
+2026 en el mercado eléctrico argentino: de 65 a 189 y de vuelta a 60 USD/MWh.
+
+Fue el primer año completo con las reglas de la Res. SE 400/2025, y pasó de todo. Armé un resumen interactivo con los datos de CAMMESA de enero a noviembre (diciembre lo sumo en enero). Cinco cosas que deja el año:
+
+1) EL PRECIO
+El monómico spot arrancó en 64,6 USD/MWh, llegó a 189,1 en junio y cerró noviembre en 60,3. Promedio enero–noviembre: 103,3 USD/MWh, 36 % más que en 2025.
+
+2) EL PETRÓLEO SUBIÓ DOS VECES, PERO AL MEM LE PEGÓ UNA SOLA
+En marzo–abril, con la guerra en Medio Oriente y el cierre de Ormuz, el Brent pasó de 71 a 117 USD/bbl. El invierno se cubrió con gas importado (14,7 MMm³/d en junio, a 26 USD/MMBtu) y gasoil.
+En octubre el Brent promedió 124, el máximo del año, y el costo marginal bajó a 35,6 USD/MWh. Había agua y casi no se quemó gasoil.
+
+3) LOS COMBUSTIBLES
+3.919 MM USD de gasto entre enero y noviembre, 36 % más que en 2025. El 67 % se fue entre mayo y agosto: 2.633 MM USD, 63 % más que en esos mismos meses de 2025.
+
+4) LA GENERACIÓN
+La térmica pasó de 61 % de la oferta en febrero a 35 % en octubre. La hidráulica de más de 50 MW generó en octubre 2,7 veces lo de febrero. La demanda creció 2,4 %.
+
+5) UN MISMO MES, TRES PRECIOS
+En junio: spot 189, energía asignada 112, contratos (MAT) 88 USD/MWh. El spot fue más barato que el contrato en 6 de 11 meses, pero en el promedio costó 21 USD/MWh más. La energía contratada en el MAT creció 53 % entre noviembre de 2025 y noviembre de 2026.
+
+En la versión interactiva está todo mes por mes: precios, combustibles, generación, demanda, los tres mercados, las resoluciones del año con su enlace (Res. SE 22, 78, 99, 109, 151, 190, 293, 305 y 328 de 2026) y lo que ya tiene fecha para 2027. Cada gráfico tiene su tabla y se puede bajar en CSV.
+
+👉 https://mmollebach.github.io/precios-mem/2026/
+
+Fuentes: CAMMESA, Variables Relevantes del MEM (base a octubre y resumen de noviembre de 2026); Res. SE 400/2025 y resoluciones de 2026 publicadas en el Boletín Oficial. El monómico spot no es el mismo indicador que los precios energizados del DTE que usé en posteos anteriores (en junio, 189,1 contra 182,9 USD/MWh). Elaboración propia; no es una herramienta oficial.
+
+¿Qué dato del año les llamó más la atención?
+
+#MercadoEléctrico #MEM #CAMMESA #Energía #Argentina #Res400 #GasNatural #Renovables #IngenieríaEléctrica

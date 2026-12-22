@@ -1,0 +1,190 @@
+:root{
+  --verde:#2C584E; --verde-medio:#3A7060; --coral:#E74433;
+  --claro1:#DCE6E2; --claro2:#EEF3F1; --durazno:#FBE4DE;
+  --fondo:#F4F6F5; --tarjeta:#FFFFFF; --borde:#DDE4E1;
+  --t1:#1F2B28; --t2:#5C6B66; --t3:#8A9792; --grilla:#E6ECEA;
+  --ambar:#B26A00;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; scroll-padding-top:118px}
+body{margin:0; background:var(--fondo); color:var(--t1); font:14px/1.5 Arial, Helvetica, sans-serif; -webkit-text-size-adjust:100%}
+a{color:var(--verde-medio)}
+.num{font-variant-numeric:tabular-nums}
+
+/* ---------- barra superior ---------- */
+.barra{position:sticky; top:0; z-index:30; background:var(--verde); color:#fff; display:flex; align-items:center; gap:18px; padding:9px 22px; box-shadow:0 1px 4px rgba(0,0,0,.18)}
+.marca{display:flex; flex-direction:column; align-items:center; flex:none}
+.marca img{height:44px; width:auto; display:block}
+.marca span{font-size:8.5px; letter-spacing:.16em; margin-top:1px; opacity:.92; white-space:nowrap}
+.barra h1{margin:0; font-size:21px; line-height:1.15; font-weight:700}
+.barra .bajada{font-size:12px; opacity:.85; margin-top:2px}
+.barra .der{margin-left:auto; text-align:right; font-size:11.5px; line-height:1.45; opacity:.9; white-space:nowrap}
+.barra .der b{font-weight:700}
+
+/* ---------- pestañas (navegación por secciones) ---------- */
+.pestanas{position:sticky; top:66px; z-index:25; background:#fff; border-bottom:1px solid var(--borde); display:flex; gap:2px; padding:0 14px; overflow-x:auto; scrollbar-width:none}
+.pestanas::-webkit-scrollbar{display:none}
+.pestanas a{flex:none; padding:11px 12px 9px; color:var(--t2); text-decoration:none; font-size:13.5px; border-bottom:3px solid transparent; white-space:nowrap}
+.pestanas a:hover{color:var(--verde)}
+.pestanas a.activa{color:var(--verde); font-weight:700; border-bottom-color:var(--coral)}
+
+main{max-width:1240px; margin:0 auto; padding:18px 18px 40px}
+section{padding-top:6px; margin-bottom:34px; animation:entra .35s ease-out both}
+@keyframes entra{from{opacity:0; transform:translateY(6px)} to{opacity:1; transform:none}}
+.sec-t{display:flex; align-items:baseline; gap:10px; margin:0 0 4px}
+.sec-t .n{font-size:12px; font-weight:700; color:var(--coral); letter-spacing:.08em}
+h2{margin:0; font-size:22px; line-height:1.2; color:var(--verde)}
+.sec-b{margin:0 0 14px; color:var(--t2); max-width:880px; font-size:14.5px}
+
+/* ---------- portada ---------- */
+.portada{background:#fff; border:1px solid var(--borde); border-radius:10px; padding:26px 28px 22px; margin-bottom:14px; border-top:4px solid var(--verde)}
+.portada .ante{font-size:12px; letter-spacing:.14em; color:var(--coral); font-weight:700; text-transform:uppercase}
+.portada h2{font-size:34px; line-height:1.12; margin:8px 0 10px; color:var(--t1); max-width:900px}
+.portada h2 em{font-style:normal; color:var(--verde)}
+.portada p{margin:0; max-width:860px; font-size:15.5px; color:var(--t2)}
+
+/* ---------- indicadores ---------- */
+.indic{display:grid; grid-template-columns:repeat(6,1fr); gap:14px; margin-bottom:14px}
+.ind{background:#fff; border:1px solid var(--borde); border-top:3px solid var(--verde-medio); border-radius:10px; padding:12px 14px 11px}
+.ind .r{font-size:10.5px; letter-spacing:.07em; text-transform:uppercase; color:var(--t2)}
+.ind .v{font-size:27px; font-weight:700; line-height:1.15; margin-top:3px; font-variant-numeric:tabular-nums}
+.ind .v small{font-size:12px; font-weight:400; color:var(--t2); margin-left:3px}
+.ind .c{font-size:12px; color:var(--t2); margin-top:3px; line-height:1.35}
+
+/* ---------- grilla y tarjetas ---------- */
+.grilla{display:grid; grid-template-columns:repeat(12,1fr); gap:14px}
+.c12{grid-column:span 12} .c8{grid-column:span 8} .c7{grid-column:span 7} .c6{grid-column:span 6} .c5{grid-column:span 5} .c4{grid-column:span 4}
+.tarjeta{background:#fff; border:1px solid var(--borde); border-radius:10px; padding:14px 16px 12px; min-width:0}
+.tarjeta h3{margin:0; font-size:15.5px; color:var(--verde); line-height:1.3}
+.tarjeta .sub{margin:2px 0 8px; font-size:12.5px; color:var(--t2)}
+.tarjeta .pie{margin:8px 0 0; font-size:11.5px; color:var(--t3); line-height:1.4}
+.cab{display:flex; align-items:flex-start; gap:10px; justify-content:space-between}
+.graf{width:100%; height:340px}
+.graf.baja{height:270px} .graf.alta{height:430px} .graf.xl{height:650px}
+
+/* controles */
+.conm{display:inline-flex; border:1px solid var(--borde); border-radius:8px; overflow:hidden; flex:none}
+.conm button{border:0; background:#fff; padding:6px 11px; font:12.5px Arial, sans-serif; color:var(--t2); cursor:pointer}
+.conm button + button{border-left:1px solid var(--borde)}
+.conm button.on{background:var(--verde); color:#fff; font-weight:700}
+.chips{display:flex; flex-wrap:wrap; gap:7px; margin:0 0 12px}
+.chip{border:1px solid var(--borde); background:#fff; color:var(--t2); border-radius:999px; padding:5px 12px; font:12.5px Arial, sans-serif; cursor:pointer; display:inline-flex; align-items:center; gap:6px}
+.chip i{width:8px; height:8px; border-radius:50%; display:inline-block}
+.chip.on{border-color:var(--verde); background:var(--claro2); color:var(--verde); font-weight:700}
+button:focus-visible, a:focus-visible, summary:focus-visible{outline:2px solid var(--coral); outline-offset:2px}
+
+/* notas */
+.nota{background:var(--claro2); border-left:4px solid var(--verde-medio); border-radius:0 8px 8px 0; padding:10px 14px; font-size:13.5px; color:var(--t1)}
+.nota.aviso{background:#FFF6E5; border-left-color:var(--ambar)}
+.nota b{color:var(--verde)}
+.nota.aviso b{color:var(--ambar)}
+.lectura{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:14px}
+.lectura .nota{height:100%}
+.lectura .nota .g{display:block; font-size:21px; font-weight:700; color:var(--verde); line-height:1.2; margin-bottom:3px; font-variant-numeric:tabular-nums}
+
+/* tabla de datos */
+details.datos{margin-top:8px; border-top:1px solid var(--grilla); padding-top:6px}
+details.datos summary{cursor:pointer; font-size:12px; color:var(--verde-medio); list-style:none; display:inline-flex; align-items:center; gap:6px; user-select:none}
+details.datos summary::-webkit-details-marker{display:none}
+details.datos summary::before{content:"▸"; font-size:10px}
+details.datos[open] summary::before{content:"▾"}
+.tabla-w{overflow-x:auto; margin-top:8px}
+table.t{border-collapse:collapse; width:100%; font-size:12.5px; font-variant-numeric:tabular-nums}
+table.t th{background:var(--verde-medio); color:#fff; font-weight:700; text-align:right; padding:6px 9px; white-space:nowrap}
+table.t th:first-child, table.t td:first-child{text-align:left}
+table.t td{padding:5px 9px; text-align:right; border-bottom:1px solid var(--grilla); white-space:nowrap}
+table.t tr:hover td{background:var(--claro2)}
+table.t tr.tot td{background:var(--durazno); font-weight:700}
+.csv{font-size:12px; margin-left:12px}
+
+/* hitos del gráfico principal */
+.hito-panel{display:grid; grid-template-columns:auto 1fr auto; gap:12px; align-items:center; margin-top:10px; background:var(--claro2); border-radius:8px; padding:12px 14px}
+.hito-panel .nro{width:34px; height:34px; border-radius:50%; background:var(--verde); color:#fff; font-weight:700; font-size:15px; display:flex; align-items:center; justify-content:center; flex:none}
+.hito-panel .f{font-size:11.5px; letter-spacing:.06em; text-transform:uppercase; color:var(--coral); font-weight:700}
+.hito-panel h4{margin:1px 0 3px; font-size:15.5px; color:var(--t1)}
+.hito-panel p{margin:0; font-size:13.5px; color:var(--t2)}
+.hito-panel .fu{font-size:11.5px; color:var(--t3); margin-top:4px}
+.flechas{display:flex; gap:6px}
+.flechas button{width:34px; height:34px; border-radius:8px; border:1px solid var(--borde); background:#fff; color:var(--verde); font-size:16px; cursor:pointer}
+.flechas button:hover{background:var(--claro1)}
+
+/* mes a mes */
+.meses{display:flex; gap:6px; flex-wrap:wrap; margin-bottom:12px}
+.meses button{border:1px solid var(--borde); background:#fff; color:var(--t2); border-radius:8px; padding:7px 0; width:58px; font:13px Arial, sans-serif; cursor:pointer; text-transform:capitalize}
+.meses button.on{background:var(--verde); border-color:var(--verde); color:#fff; font-weight:700}
+.mm-ind{display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-bottom:14px}
+.mm-ind .ind{padding:10px 12px}
+.mm-ind .ind .v{font-size:22px}
+.seg-t{font-size:12.5px; color:var(--t2); margin:12px 0 5px; display:flex; justify-content:space-between; gap:8px}
+.seg{display:flex; height:30px; gap:2px; border-radius:6px; overflow:hidden}
+.seg div{height:100%; min-width:2px; transition:flex-basis .45s cubic-bezier(.2,.7,.2,1)}
+.ley{display:flex; flex-wrap:wrap; gap:4px 14px; margin-top:7px; font-size:12.5px; color:var(--t2)}
+.ley span{display:inline-flex; align-items:center; gap:6px; white-space:nowrap}
+.ley i{width:10px; height:10px; border-radius:2px; display:inline-block; flex:none}
+.ley b{color:var(--t1); font-variant-numeric:tabular-nums}
+.mm-que{margin:0; padding:0; list-style:none}
+.mm-que li{padding:8px 0; border-bottom:1px solid var(--grilla); font-size:13.5px}
+.mm-que li:last-child{border-bottom:0}
+.mm-que .f{font-size:11px; color:var(--coral); font-weight:700; letter-spacing:.05em; text-transform:uppercase}
+
+/* línea de tiempo */
+.lt{position:relative; margin:0; padding:0 0 0 22px; list-style:none}
+.lt::before{content:""; position:absolute; left:6px; top:6px; bottom:6px; width:2px; background:var(--claro1)}
+.lt li{position:relative; padding:0 0 16px}
+.lt li::before{content:""; position:absolute; left:-21px; top:5px; width:10px; height:10px; border-radius:50%; background:#fff; border:2px solid var(--verde-medio)}
+.lt li.reg::before{border-color:var(--verde-medio)} .lt li.com::before{border-color:#f47230} .lt li.mer::before{border-color:#257de0}
+.lt .f{font-size:11.5px; font-weight:700; letter-spacing:.05em; color:var(--t2); text-transform:uppercase}
+.lt .ins{display:inline-block; font-size:10.5px; border-radius:999px; padding:1px 8px; margin-left:6px; background:var(--claro1); color:var(--verde); font-weight:700; letter-spacing:.03em; text-transform:none}
+.lt h4{margin:2px 0 2px; font-size:15px; color:var(--t1)}
+.lt p{margin:0; font-size:13.5px; color:var(--t2); max-width:900px}
+.lt .fu{font-size:11.5px; color:var(--t3); margin-top:3px}
+.lt li[hidden]{display:none}
+
+/* 2027 */
+.prox{display:grid; grid-template-columns:repeat(3,1fr); gap:14px}
+.prox .tarjeta{border-top:3px solid var(--verde-medio)}
+.prox .cu{font-size:11.5px; letter-spacing:.06em; text-transform:uppercase; color:var(--coral); font-weight:700}
+.prox h3{margin-top:3px}
+.prox p{margin:6px 0 0; font-size:13.5px; color:var(--t2)}
+
+/* fuentes */
+.fuentes ul{margin:6px 0 0; padding-left:18px; font-size:13.5px; color:var(--t2)}
+.fuentes li{margin-bottom:5px}
+.fuentes h3{margin-bottom:2px}
+
+footer{max-width:1240px; margin:0 auto; padding:16px 18px 34px; color:var(--t3); font-size:12px; border-top:1px solid var(--borde)}
+footer b{color:var(--t2)}
+
+/* ---------- adaptable ---------- */
+@media (max-width:1100px){
+  .indic{grid-template-columns:repeat(3,1fr)}
+  .c8,.c7,.c6,.c5,.c4{grid-column:span 12}
+  .prox{grid-template-columns:1fr 1fr}
+}
+@media (max-width:720px){
+  html{scroll-padding-top:104px}
+  .barra{padding:8px 12px; gap:10px}
+  .marca img{height:36px} .marca span{font-size:7px}
+  .barra h1{font-size:15.5px} .barra .bajada{display:none} .barra .der{display:none}
+  .pestanas{top:56px; padding:0 6px} .pestanas a{padding:10px 9px 8px; font-size:13px}
+  main{padding:12px 10px 30px}
+  .portada{padding:18px 16px 16px} .portada h2{font-size:25px} .portada p{font-size:14.5px}
+  .indic{grid-template-columns:1fr 1fr; gap:10px} .ind .v{font-size:23px}
+  .tarjeta{padding:12px 11px 10px}
+  .graf{height:300px} .graf.alta{height:360px} .graf.xl{height:600px}
+  .lectura{grid-template-columns:1fr} .prox{grid-template-columns:1fr}
+  .mm-ind{grid-template-columns:1fr 1fr}
+  .meses button{width:calc((100% - 30px)/6)}
+  .hito-panel{grid-template-columns:auto 1fr} .hito-panel .flechas{grid-column:1 / -1; justify-content:flex-end}
+  h2{font-size:19px}
+  .cab{flex-direction:column; gap:6px}
+}
+@media print{
+  .barra,.pestanas{position:static} .conm,.chips,.flechas,.meses,details.datos{display:none !important}
+  body{background:#fff} .tarjeta,.ind,.portada{break-inside:avoid}
+  section{animation:none}
+}
+
+/* sin biblioteca de gráficos: quedan los textos y las tablas */
+.sin-graf .graf{display:none}
+.sin-graf .tarjeta .sub::after{content:" (No se pudo cargar la biblioteca de gráficos: los datos están en la tabla.)"; color:var(--ambar)}

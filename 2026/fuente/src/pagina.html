@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mercado eléctrico argentino · Resumen 2026 — MEB Ingeniería</title>
+<meta name="description" content="El año del mercado eléctrico mayorista argentino en datos: precios, combustibles, generación, demanda, los tres mercados de la Res. SE 400/2025 y la regulación de 2026. Elaboración propia con datos públicos de CAMMESA.">
+<meta name="author" content="Ing. Marcelo Molle — MEB Ingeniería · Proyectos Eléctricos">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mercado eléctrico argentino · Resumen 2026">
+<meta property="og:description" content="De 65 a 189 y de vuelta a 60 USD/MWh: precios, combustibles, generación, demanda y regulación del MEM en 2026, con datos de CAMMESA.">
+<meta property="og:url" content="https://mmollebach.github.io/precios-mem/2026/">
+<meta property="og:image" content="https://mmollebach.github.io/precios-mem/2026/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<link rel="canonical" href="https://mmollebach.github.io/precios-mem/2026/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+/*__CSS__*/
+</style>
+</head>
+<body>
+
+<header class="barra">
+  <div class="marca"><img src="data:image/png;base64,__LOGO__" alt="MEB Ingeniería · Proyectos Eléctricos" width="96" height="44"><span>ING. MARCELO MOLLE</span></div>
+  <div>
+    <h1>Mercado eléctrico argentino · Resumen 2026</h1>
+    <div class="bajada">Elaboración propia con datos públicos de CAMMESA y normativa de la Secretaría de Energía</div>
+  </div>
+  <div class="der">Datos: <b>enero a noviembre de 2026</b><br>Generado el __GENERADO__ · diciembre se suma en enero</div>
+</header>
+
+<nav class="pestanas" id="pestanas" aria-label="Secciones">
+  <a href="#resumen" class="activa">Resumen</a>
+  <a href="#precios">Precios</a>
+  <a href="#combustibles">Petróleo y gas</a>
+  <a href="#generacion">Generación</a>
+  <a href="#demanda">Demanda</a>
+  <a href="#mercados">Tres mercados</a>
+  <a href="#mes">Mes a mes</a>
+  <a href="#regulacion">Regulación</a>
+  <a href="#y2027">Lo que viene</a>
+  <a href="#fuentes">Fuentes y método</a>
+</nav>
+
+<main>
+
+<section id="resumen">
+  <div class="portada">
+    <div class="ante">El año del MEM en datos · enero a noviembre de 2026</div>
+    <h2 id="tit-portada">El precio spot de la energía en 2026</h2>
+    <p>2026 fue el primer año completo con las reglas de la Res. SE 400/2025. En el medio hubo una guerra que llevó el petróleo por encima de 120 USD/bbl, un invierno que se cubrió con gas importado y gasoil, y una primavera con tanta agua que el precio volvió al punto de partida aunque el crudo seguía caro. Esta página ordena lo que pasó, mes por mes, con los datos que publica CAMMESA.</p>
+  </div>
+
+  <div class="indic" id="indic"></div>
+
+  <div class="tarjeta">
+    <h3>El spot casi se triplicó en invierno y cerró por debajo de enero</h3>
+    <p class="sub">Monómico spot del MEM, promedio mensual en USD/MWh. Los círculos numerados son los hitos del año: tocá uno para ver qué pasó.</p>
+    <div class="graf alta" id="g-principal" role="img" aria-label="Monómico spot mensual de 2026 comparado con 2025, con siete hitos del año"></div>
+    <div class="hito-panel" id="hito" aria-live="polite"></div>
+    <div id="t-principal"></div>
+    <p class="pie">Fuente: CAMMESA, Variables Relevantes del MEM (base a octubre de 2026 y resumen de noviembre de 2026). Antes de noviembre de 2025 no existía la separación en tres mercados; la comparación con 2025 es orientativa.</p>
+  </div>
+</section>
+
+<section id="precios">
+  <div class="sec-t"><span class="n">01</span><h2>Un mismo mes, tres precios</h2></div>
+  <p class="sec-b">Con la Res. SE 400/2025 la energía se liquida en tres mercados. La demanda de las distribuidoras (primero la residencial, después la no residencial) se cubre con la generación asignada; quien firma un contrato paga el precio pactado en el Mercado a Término (MAT); el resto, incluidos los grandes usuarios de las distribuidoras (GUDI), queda expuesto al spot.</p>
+  <div class="grilla">
+    <div class="tarjeta c12">
+      <h3>En invierno el spot llegó a más del doble que el contrato</h3>
+      <p class="sub">Precio monómico por mercado, USD/MWh, noviembre de 2025 a noviembre de 2026 (los 13 meses con las reglas nuevas).</p>
+      <div class="graf" id="g-tres" role="img" aria-label="Precio monómico spot, de la energía asignada y del Mercado a Término, noviembre 2025 a noviembre 2026"></div>
+      <div id="t-tres"></div>
+      <p class="pie">Fuente: CAMMESA, Variables Relevantes del MEM. Spot: monómico de energía, potencia, servicios y transporte. Asignada: costo monómico de la generación asignada. MAT: precio medio de los contratos.</p>
+    </div>
+  </div>
+  <div class="lectura" id="lec-precios"></div>
+</section>
+
+<section id="combustibles">
+  <div class="sec-t"><span class="n">02</span><h2>Las idas y vueltas del petróleo y el gas</h2></div>
+  <p class="sec-b">El petróleo subió dos veces en el año: en marzo–abril y en septiembre–octubre. La primera suba llegó al precio de la energía porque el invierno se cubrió con gas importado y combustibles líquidos. La segunda casi no se notó: había agua, casi no se quemó gasoil y el gas de las centrales volvió a costar casi lo mismo que en verano.</p>
+  <div class="grilla">
+    <div class="tarjeta c7">
+      <h3>El petróleo marcó dos picos; el costo marginal, uno solo</h3>
+      <p class="sub">Tres paneles con el mismo eje de tiempo y cada uno con su unidad. Promedios mensuales de 2026.</p>
+      <div class="graf xl" id="g-paneles" role="img" aria-label="Tres paneles: precio del Brent, precio del gas en centrales y costo marginal operado, enero a noviembre de 2026"></div>
+      <div id="t-paneles"></div>
+      <p class="pie">Fuente: CAMMESA, Variables Relevantes del MEM (el Brent es la serie de la EIA que publica CAMMESA). El resumen de noviembre informa solo el gas nacional (3,2 USD/MMBtu), por eso las líneas de gas llegan hasta octubre.</p>
+    </div>
+    <div class="c5" style="display:grid; gap:14px; align-content:start">
+      <div class="tarjeta">
+        <h3>Dos tercios del gasto en combustibles se fueron en cuatro meses</h3>
+        <p class="sub">Gasto mensual en combustibles para generación, MM USD. En naranja, mayo a agosto.</p>
+        <div class="graf baja" id="g-gasto" role="img" aria-label="Gasto mensual en combustibles para generación, 2026"></div>
+        <div id="t-gasto"></div>
+      </div>
+      <div class="tarjeta">
+        <h3>El gasoil se concentró entre mayo y julio</h3>
+        <p class="sub">Gasoil consumido en centrales, miles de m³ por mes.</p>
+        <div class="graf baja" id="g-gasoil" role="img" aria-label="Consumo mensual de gasoil en centrales, 2026"></div>
+      </div>
+    </div>
+    <div class="tarjeta c12">
+      <h3>En junio, más de un tercio del gas de las centrales fue importado</h3>
+      <p class="sub">Gas natural consumido en generación, MMm³/d, según origen.</p>
+      <div class="graf baja" id="g-gas" role="img" aria-label="Gas natural consumido en centrales según origen nacional o importado, 2026"></div>
+      <div id="t-gas"></div>
+      <p class="pie">Fuente: CAMMESA, Variables Relevantes del MEM. Gas nacional calculado como total menos importado.</p>
+    </div>
+  </div>
+  <div class="lectura" id="lec-comb"></div>
+</section>
+
+<section id="generacion">
+  <div class="sec-t"><span class="n">03</span><h2>Con qué se generó</h2></div>
+  <p class="sec-b">La térmica cubrió seis de cada diez MWh en verano y poco más de un tercio en octubre. Entre una punta y la otra cambió el agua: la hidráulica de más de 50 MW generó en octubre casi el triple que en febrero.</p>
+  <div class="grilla">
+    <div class="tarjeta c12">
+      <div class="cab">
+        <div><h3>Desde agosto, más agua y menos térmica</h3>
+        <p class="sub">Oferta mensual por fuente, enero a noviembre de 2026.</p></div>
+        <div class="conm" id="c-gen" role="group" aria-label="Unidad del gráfico"><button type="button" class="on" data-v="gwh" aria-pressed="true">GWh</button><button type="button" data-v="pct" aria-pressed="false">% de la oferta</button></div>
+      </div>
+      <div class="graf" id="g-gen" role="img" aria-label="Oferta mensual de energía por fuente, 2026"></div>
+      <div class="seg-t"><span>Enero a noviembre de 2026, participación en la oferta</span></div>
+      <div class="seg" id="seg-anio"></div>
+      <div class="ley" id="ley-anio"></div>
+      <div id="t-gen"></div>
+      <p class="pie">Fuente: CAMMESA, Variables Relevantes del MEM. «Renovable» es la generación de las leyes 26.190 y 27.191 (eólica, solar, bioenergías e hidráulica de hasta 50 MW). En la base de CAMMESA, la suma por fuente de enero difiere 3,4 GWh de la oferta total (0,02 %).</p>
+    </div>
+  </div>
+  <div class="lectura" id="lec-gen"></div>
+</section>
+
+<section id="demanda">
+  <div class="sec-t"><span class="n">04</span><h2>Cuánto se consumió</h2></div>
+  <p class="sec-b">La demanda de enero a noviembre quedó algo por encima de la de 2025, con un verano más bajo y un mayo mucho más alto que los del año anterior.</p>
+  <div class="grilla">
+    <div class="tarjeta c7">
+      <h3>La demanda creció en ocho de los once meses</h3>
+      <p class="sub">Demanda mensual del MEM, GWh.</p>
+      <div class="graf" id="g-dem" role="img" aria-label="Demanda mensual del MEM en 2025 y 2026"></div>
+      <div id="t-dem"></div>
+      <p class="pie">Fuente: CAMMESA, Variables Relevantes del MEM. La tabla incluye la potencia máxima bruta de cada mes; el récord vigente es 30.257 MW (10-02-2025).</p>
+    </div>
+    <div class="tarjeta c5">
+      <h3>Mayo fue el mes que más se apartó de 2025</h3>
+      <p class="sub">Variación interanual de la demanda, %.</p>
+      <div class="graf" id="g-demvar" role="img" aria-label="Variación interanual de la demanda mensual, 2026 contra 2025"></div>
+      <p class="pie">Azul: meses por encima de 2025. Naranja: meses por debajo.</p>
+    </div>
+  </div>
+</section>
+
+<section id="mercados">
+  <div class="sec-t"><span class="n">05</span><h2>Los tres mercados de la Res. 400, en energía</h2></div>
+  <p class="sec-b">La generación asignada (contratos de abastecimiento del MEM, hidráulicas de concesión nacional, binacionales, nucleares e importación) va primero a la demanda de las distribuidoras. Lo que no se asigna ni se contrata se liquida en el spot. Cuánto pesa cada mercado cambia con el agua y con los contratos que se van firmando.</p>
+  <div class="grilla">
+    <div class="tarjeta c12">
+      <div class="cab">
+        <div><h3>El spot pasó de cuatro de cada diez MWh a uno de cada cuatro</h3>
+        <p class="sub">Energía liquidada en cada mercado, noviembre de 2025 a noviembre de 2026.</p></div>
+        <div class="conm" id="c-mer" role="group" aria-label="Unidad del gráfico"><button type="button" data-v="gwh" aria-pressed="false">GWh</button><button type="button" class="on" data-v="pct" aria-pressed="true">% de la oferta</button></div>
+      </div>
+      <div class="graf" id="g-mer" role="img" aria-label="Energía liquidada en los mercados asignado, a término y spot, noviembre 2025 a noviembre 2026"></div>
+      <div id="t-mer"></div>
+      <p class="pie">Fuente: CAMMESA, Variables Relevantes del MEM. El spot incluye la autogeneración. Marco: Res. SE 400/2025, arts. 3, 4 y 5 y Anexo I.</p>
+    </div>
+  </div>
+  <div class="lectura" id="lec-mer"></div>
+</section>
+
+<section id="mes">
+  <div class="sec-t"><span class="n">06</span><h2>Mes a mes</h2></div>
+  <p class="sec-b">Elegí un mes para ver su foto completa: precios, combustibles, con qué se generó y en qué mercado se liquidó.</p>
+  <div class="tarjeta">
+    <div class="meses" id="meses" role="group" aria-label="Mes"></div>
+    <h3 id="mm-tit" style="font-size:18px; margin-bottom:10px"></h3>
+    <div class="mm-ind" id="mm-ind" aria-live="polite"></div>
+    <div class="grilla">
+      <div class="c7">
+        <div class="seg-t" id="mm-gen-t"></div><div class="seg" id="mm-gen"></div><div class="ley" id="mm-gen-l"></div>
+        <div class="seg-t" id="mm-mer-t" style="margin-top:18px"></div><div class="seg" id="mm-mer"></div><div class="ley" id="mm-mer-l"></div>
+      </div>
+      <div class="c5">
+        <div class="seg-t"><span>Qué pasó ese mes</span></div>
+        <ul class="mm-que" id="mm-que"></ul>
+      </div>
+    </div>
+    <p class="pie">Fuente: CAMMESA, Variables Relevantes del MEM. s/d: dato no informado en el resumen de noviembre.</p>
+  </div>
+</section>
+
+<section id="regulacion">
+  <div class="sec-t"><span class="n">07</span><h2>La regulación de 2026, en orden</h2></div>
+  <p class="sec-b">Las resoluciones de la Secretaría de Energía que movieron las reglas y los precios del MEM, junto con los hechos de combustibles y de mercado que las explican. Cada entrada lleva su fuente.</p>
+  <div class="tarjeta">
+    <div class="chips" id="lt-chips" role="group" aria-label="Filtrar hitos"></div>
+    <ul class="lt" id="lt"></ul>
+  </div>
+</section>
+
+<section id="y2027">
+  <div class="sec-t"><span class="n">08</span><h2>Lo que viene en 2027</h2></div>
+  <p class="sec-b">Lo que ya está escrito en resoluciones o previsto en la programación de CAMMESA. Son fechas y valores previstos, no hechos.</p>
+  <div class="prox">
+    <div class="tarjeta"><div class="cu">Enero de 2027</div><h3>Ingreso al MEM todos los meses</h3><p>Los grandes usuarios (GUMA y GUME) pueden pedir su ingreso al MEM cualquier mes: la solicitud se presenta hasta el último día hábil del mes previo y el ingreso es el día 1. El primer mes de aprobación es enero de 2027.</p><p class="pie">Res. SE 293/2026, arts. 3 y 5 y Anexo III.</p></div>
+    <div class="tarjeta"><div class="cu">Verano 2026-2027</div><h3>Pico previsto de 32.000 MW</h3><p>CAMMESA prevé un pico por encima del récord vigente (30.257 MW, 10-02-2025), con despacho térmico entre 14 % y 19 % menor que el del verano anterior y un costo marginal medio semanal de 36 a 41 USD/MWh.</p><p class="pie">CAMMESA, Programación Estacional de Verano 2026-2027.</p></div>
+    <div class="tarjeta"><div class="cu">Diciembre de 2026 – enero de 2027</div><h3>Las primeras baterías del GBA</h3><p>La convocatoria AlmaGBA adjudicó 713 MW de almacenamiento. La programación de verano prevé los primeros ingresos en diciembre (Dock Sud 90 MW, Chingolo 24 MW, Costanera 55 MW) y Nuevo Puerto (150 MW) el 1-01-2027.</p><p class="pie">Boletín Oficial del 18-06-2026 (considerandos) y CAMMESA, Programación Estacional de Verano.</p></div>
+    <div class="tarjeta"><div class="cu">Abril de 2027</div><h3>60 % de la energía spot, contratable</h3><p>La parte de la energía de generadores térmicos e hidráulicos del spot que puede venderse por contrato sube de 20 % a 60 %. El 1-04-2028 pasa a 80 % y desde el 1-01-2029 no hay tope para grandes usuarios.</p><p class="pie">Res. SE 293/2026, art. 2 (punto 8.3.1 de las Reglas).</p></div>
+    <div class="tarjeta"><div class="cu">Mayo de 2027 (estimado)</div><h3>Más gas de Vaca Muerta para el invierno</h3><p>La ampliación del Gasoducto Perito Moreno, a cargo de TGS, suma 14 MMm³/d de capacidad de transporte. Con esa obra se espera menos GNL y menos combustibles líquidos en el invierno de 2027.</p><p class="pie">CAMMESA, Programación Estacional de Verano; La Nación, 05-08-2026.</p></div>
+    <div class="tarjeta"><div class="cu">2027 y 2028</div><h3>Costo variable declarado con más margen a la baja</h3><p>Para los generadores con gestión propia de combustible, el piso del costo variable declarado baja al 50 % del valor de referencia en 2027 y al 25 % en 2028. El margen máximo sobre la referencia baja a 17,5 % y 10 %.</p><p class="pie">Res. SE 293/2026, art. 1 (punto 3.4 de las Reglas).</p></div>
+  </div>
+</section>
+
+<section id="fuentes" class="fuentes">
+  <div class="sec-t"><span class="n">09</span><h2>Fuentes y método</h2></div>
+  <div class="grilla">
+    <div class="tarjeta c6">
+      <h3>De dónde sale cada número</h3>
+      <ul>
+        <li><b>Series mensuales</b> (precios, combustibles, generación, demanda y mercados): CAMMESA, «Variables Relevantes del MEM». Enero de 2025 a octubre de 2026: base de datos oficial. Noviembre de 2026: <a href="https://ageera.com.ar/wp-content/uploads/2026/12/Variables-Relevantes-del-MEM-Noviembre-2026.pdf" target="_blank" rel="noopener">resumen mensual</a> (láminas 3, 4, 5, 7, 8, 9, 12 y 13).</li>
+        <li><b>Reglas del mercado</b>: <a href="https://www.argentina.gob.ar/normativa/nacional/norma-419016/texto" target="_blank" rel="noopener">Res. SE 400/2025</a> (B.O. 21-10-2025), arts. 3, 4 y 5 y Anexo I, y sus modificatorias de 2026 (Res. SE 78, 99 y 293).</li>
+        <li><b>Precios estacionales</b>: Res. SE 22, 109, 151, 190, 305 y 328 de 2026, publicadas en el Boletín Oficial.</li>
+        <li><b>Petróleo, GNL y contexto</b>: notas periodísticas fechadas, enlazadas en cada hito.</li>
+        <li><b>Previsiones 2027</b>: Programación Estacional de Verano 2026-2027 de CAMMESA y Res. SE 293/2026.</li>
+        <li><b>Serie mensual de precios energizados del DTE</b> (enero de 2020 en adelante, con la apertura de cada mes): <a href="https://mmollebach.github.io/precios-mem/" target="_blank" rel="noopener">mmollebach.github.io/precios-mem</a>.</li>
+      </ul>
+    </div>
+    <div class="tarjeta c6">
+      <h3>Controles y salvedades</h3>
+      <ul>
+        <li>Las series de enero de 2025 a octubre de 2026 se compararon valor por valor con la base oficial de CAMMESA. En los once meses, asignada + MAT + spot coincide con la oferta total publicada. Los promedios de doce meses (diciembre de 2025 a noviembre de 2026) reproducen los que informa CAMMESA: spot 99,6, asignada 83,5 y MAT 82,0 USD/MWh.</li>
+        <li>El <b>monómico spot</b> no es el mismo indicador que los «precios mensuales energizados» del DTE. En junio: 189,1 contra 182,9 USD/MWh.</li>
+        <li>Los valores de noviembre salen del resumen mensual y pueden ajustarse cuando CAMMESA publique la base definitiva. El resumen no informa precio medio del gas en centrales, eólica y solar por separado ni potencia máxima.</li>
+        <li>El Brent es el promedio mensual de la serie de la EIA que reproduce CAMMESA; puede diferir de las cotizaciones de futuros que cita la prensa.</li>
+        <li>Diciembre de 2026 no está incluido. La página se actualiza en enero con el año completo.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <b>MEB Ingeniería · Proyectos Eléctricos — Ing. Marcelo Molle.</b> Elaboración propia con datos públicos de CAMMESA y normativa de la Secretaría de Energía. No es una herramienta oficial de CAMMESA ni de la Secretaría de Energía. Último dato: __ULTIMO__. Generado el __GENERADO__.
+</footer>
+
+<script>window.DATOS = /*__DATA__*/;</script>
+<script>
+/*__APP__*/
+</script>
+<script>
+(function () {
+  function cargar(src, ok, err) { var s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = err; document.head.appendChild(s); }
+  function listo() { window.iniciar(); }
+  cargar('lib/echarts.min.js', listo, function () {
+    cargar('https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js', listo, listo);
+  });
+})();
+</script>
+</body>
+</html>
